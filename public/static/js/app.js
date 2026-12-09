@@ -9,7 +9,14 @@
   var prefs = FF.loadPrefs();
   var lobby = null, phones = false;
 
-  var DEFAULT_OPTS = { sound: 1, hostPanel: 1, multipliers: 1, fastMoney: 1 };
+  var DEFAULT_OPTS = { sound: 1, hostPanel: 0, multipliers: 1, fastMoney: 1 };
+  // The host panel used to default to on; reset any saved value once so it starts hidden.
+  if (!prefs.hostPanelHidden) {
+    prefs.hostPanelHidden = true;
+    prefs.hostPanel = false;
+    if (prefs.opts) prefs.opts.hostPanel = 0;
+    FF.savePrefs(prefs);
+  }
   var opts = Object.assign({}, DEFAULT_OPTS, prefs.opts || {});
 
   var SCREENS = ['setup', 'admin', 'game', 'player', 'mod'];

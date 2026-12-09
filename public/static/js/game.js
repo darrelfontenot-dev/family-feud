@@ -218,7 +218,7 @@
   }
 
   function applyPanelPref() {
-    var on = prefs.hostPanel !== false;
+    var on = prefs.hostPanel === true;
     $('ff-panel').hidden = !on;
     $('ff-game-wrap').classList.toggle('has-panel', on);
     if (engine) renderPanel(engine.s);
@@ -340,7 +340,7 @@
       '<button type="button" class="btn" data-m="help">Keys &amp; Rules (?)</button>' +
       (s.room ? '<button type="button" class="btn" data-m="code">Show Join Code Big</button>' : '') +
       '<button type="button" class="btn" data-m="quit">Leave Game</button></div>' +
-      '<h3>Settings</h3>' + tog('sound', 'Sound Effects', S.isEnabled()) + tog('hostPanel', 'Show Host Panel on This Screen', prefs.hostPanel !== false) + '</div>';
+      '<h3>Settings</h3>' + tog('sound', 'Sound Effects', S.isEnabled()) + tog('hostPanel', 'Show Host Panel on This Screen', prefs.hostPanel === true) + '</div>';
     if (!dlg.open) dlg.showModal();
   }
 
@@ -379,7 +379,7 @@
     $('t-sound').onclick = function () { S.setEnabled(!S.isEnabled()); prefs.sound = S.isEnabled(); FF.savePrefs(prefs); $('t-sound').textContent = S.isEnabled() ? '\uD83D\uDD0A' : '\uD83D\uDD07'; };
     $('t-full').onclick = toggleFullscreen;
     $('t-menu').onclick = openMenu;
-    $('t-panel').onclick = function () { prefs.hostPanel = prefs.hostPanel === false; FF.savePrefs(prefs); applyPanelPref(); };
+    $('t-panel').onclick = function () { prefs.hostPanel = !prefs.hostPanel; FF.savePrefs(prefs); applyPanelPref(); };
     ['dlg-menu', 'dlg-help', 'dlg-mod'].forEach(function (id) {
       var d = $(id);
       d.addEventListener('click', function (e) { if (e.target === d) d.close(); });
