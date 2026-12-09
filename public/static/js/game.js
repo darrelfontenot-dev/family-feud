@@ -41,7 +41,9 @@
     applyPanelPref();
     wire();
     if (localStorage.getItem(FF.MOD_KEY)) modOpen().catch(function () {});
+    S.preload();
     onChange(engine.s);
+    if (engine.s.phase === 'intro') S.play('intro');
   }
 
   function stop() {

@@ -1,19 +1,12 @@
-Put the Family Feud soundboard files in this folder. Each file replaces the built-in synthesised sound for that cue.
-Name the file after the cue (.mp3, .wav, .ogg or .m4a):
+Sound files used by the game. The cue-to-file mapping lives in FILES in public/static/js/audio.js:
 
-  reveal      an answer flips over (the "ding")
-  strike      a wrong answer (the buzzer)
-  buzz        a team buzzes in at the face-off
-  facewon     a team wins the face-off
-  roundstart  a round or the play/pass choice begins
-  roundwon    a team takes the round's points
-  stealwon    a team steals the bank
-  steal       three strikes: the steal chance begins
-  fmhit       Fast Money answer on the board
-  fmmiss      Fast Money answer not on the board
-  fmwin       Fast Money target reached
-  fmlose      Fast Money target missed
-  timer       Fast Money timer started
-  gameover    the game ends
+  intro-family-feud.mp3                  game start (before the first face-off)
+  family-feud-you-said.mp3               a round or the play/pass choice begins
+  family-feud-answer-buzzer.mp3          a team buzzes in at the face-off
+  family-feud-good-answer.mp3            an answer flips over
+  family-feud-wrong-answer-buzzer.mp3    a strike, or a Fast Money answer not on the board
+  family-feud-ding.mp3                   face-off won, or a Fast Money answer on the board
+  family-feud-win-sound-effect.mp3       round won, bank stolen, game over
+  fast-money-round-win-family-feud.mp3   Fast Money target reached
 
-A cue with no file keeps using the built-in sound.
+Cues not mapped there (fmlose, timer) use the built-in synthesised sounds.

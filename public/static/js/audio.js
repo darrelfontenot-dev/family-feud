@@ -1,4 +1,4 @@
-/* Sound effects, synthesised with Web Audio (no audio files). All of it is original to this app. */
+/* Sound effects: the mp3 files in public/static/sounds/ where mapped below, otherwise synthesised with Web Audio. */
 (function (global) {
   'use strict';
 
@@ -53,33 +53,46 @@
     tick: function () { tone(1400, 0, 0.04, { type: 'square', gain: 0.1 }); }
   };
 
-  /* Optional sound files: drop an mp3 named after a cue (reveal.mp3, strike.mp3, ...) into public/static/sounds/ and it
-   * replaces the built-in synthesised sound for that cue. Each file is probed once; no file means the synth plays. */
-  var fileState = {};   // name -> 'checking' | 'yes' | 'no'
-  var EXTS = ['mp3', 'wav', 'ogg', 'm4a'];
+  /* Sound files in public/static/sounds/ that play for each cue. A cue not listed here uses the synthesised sound;
+   * null means the cue is silent (the steal chance follows a strike, which already played the buzzer). */
+  var DIR = '/static/sounds/';
+  var FILES = {
+    intro: 'intro-family-feud.mp3',
+    roundstart: 'family-feud-you-said.mp3',
+    buzz: 'family-feud-answer-buzzer.mp3',
+    reveal: 'family-feud-good-answer.mp3',
+    strike: 'family-feud-wrong-answer-buzzer.mp3',
+    steal: null,
+    facewon: 'family-feud-ding.mp3',
+    roundwon: 'family-feud-win-sound-effect.mp3',
+    stealwon: 'family-feud-win-sound-effect.mp3',
+    gameover: 'family-feud-win-sound-effect.mp3',
+    fmhit: 'family-feud-ding.mp3',
+    fmmiss: 'family-feud-wrong-answer-buzzer.mp3',
+    fmwin: 'fast-money-round-win-family-feud.mp3'
+  };
+  var audios = {};      // file -> preloaded Audio
+  var current = null;   // the long intro/jingle currently playing
 
-  function probe(name, i) {
-    i = i || 0;
-    if (i >= EXTS.length) { fileState[name] = 'no'; return; }
-    var url = '/static/sounds/' + name + '.' + EXTS[i];
-    fetch(url, { method: 'HEAD' }).then(function (r) {
-      var type = r.headers.get('content-type') || '';
-      if (r.ok && /audio|ogg|mpeg|wav|octet/i.test(type)) { fileState[name] = { url: url }; }
-      else probe(name, i + 1);
-    }, function () { probe(name, i + 1); });
+  function load(file) {
+    if (!audios[file]) { audios[file] = new Audio(DIR + file); audios[file].preload = 'auto'; }
+    return audios[file];
   }
 
   function playFile(name) {
-    var st = fileState[name];
-    if (st === undefined) { fileState[name] = 'checking'; probe(name); return false; }
-    if (!st || typeof st === 'string') return false;
-    var a = new Audio(st.url);
+    if (!Object.prototype.hasOwnProperty.call(FILES, name)) return false;
+    var file = FILES[name];
+    if (current) { current.pause(); current = null; }   // a new cue cuts off the intro
+    if (!file) return true;
+    var a = load(file).cloneNode();
     a.volume = 1;
+    if (name === 'intro') current = a;
     a.play().catch(function () { /* blocked or broken: nothing more to do */ });
     return true;
   }
 
   global.FFSound = {
+    preload: function () { Object.keys(FILES).forEach(function (k) { if (FILES[k]) load(FILES[k]); }); },
     play: function (name) {
       if (!enabled) return;
       if (playFile(name)) return;

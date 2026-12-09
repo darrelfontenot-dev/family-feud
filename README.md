@@ -22,7 +22,7 @@ A host-run Family Feud game. Static front end in `public/`, FastAPI backend in `
 
 ## Sounds
 
-Drop files named after the cues (see `public/static/sounds/README.txt`) into `public/static/sounds/` to replace the built-in synthesised sounds.
+The mp3 files in `public/static/sounds/` are mapped to game events in `FILES` in `public/static/js/audio.js` (see the README there). Events without a file use built-in synthesised sounds.
 
 ## Run locally
 
