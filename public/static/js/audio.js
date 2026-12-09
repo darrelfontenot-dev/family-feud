@@ -87,7 +87,18 @@
     var a = load(file).cloneNode();
     a.volume = 1;
     if (name === 'intro') current = a;
-    a.play().catch(function () { /* blocked or broken: nothing more to do */ });
+    var p = a.play();
+    if (p && p.catch) p.catch(function () {
+      // Autoplay was blocked: start the intro on the first tap or key press instead.
+      if (name !== 'intro' || current !== a) return;
+      var retry = function () {
+        document.removeEventListener('pointerdown', retry, true);
+        document.removeEventListener('keydown', retry, true);
+        if (current === a && enabled) a.play().catch(function () {});
+      };
+      document.addEventListener('pointerdown', retry, true);
+      document.addEventListener('keydown', retry, true);
+    });
     return true;
   }
 
