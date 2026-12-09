@@ -1,0 +1,326 @@
+{
+  "id": "family-favorites",
+  "title": "Family Favorites",
+  "rounds": [
+    {
+      "question": "Name a favorite pizza topping.",
+      "answers": [
+        {
+          "text": "Pepperoni",
+          "points": 38
+        },
+        {
+          "text": "Cheese",
+          "points": 20
+        },
+        {
+          "text": "Sausage",
+          "points": 14
+        },
+        {
+          "text": "Mushrooms",
+          "points": 10
+        },
+        {
+          "text": "Pineapple",
+          "points": 7
+        },
+        {
+          "text": "Olives",
+          "points": 5
+        },
+        {
+          "text": "Peppers",
+          "points": 4
+        }
+      ]
+    },
+    {
+      "question": "Name a pet people keep at home.",
+      "answers": [
+        {
+          "text": "Dog",
+          "points": 42
+        },
+        {
+          "text": "Cat",
+          "points": 34
+        },
+        {
+          "text": "Fish",
+          "points": 10
+        },
+        {
+          "text": "Hamster",
+          "points": 5
+        },
+        {
+          "text": "Bird",
+          "points": 4
+        },
+        {
+          "text": "Rabbit",
+          "points": 3
+        }
+      ]
+    },
+    {
+      "question": "Name something you would find at a birthday party.",
+      "answers": [
+        {
+          "text": "Cake",
+          "points": 35
+        },
+        {
+          "text": "Balloons",
+          "points": 25
+        },
+        {
+          "text": "Presents",
+          "points": 18
+        },
+        {
+          "text": "Candles",
+          "points": 8
+        },
+        {
+          "text": "Music",
+          "points": 5
+        },
+        {
+          "text": "Games",
+          "points": 4
+        },
+        {
+          "text": "Pinata",
+          "points": 3
+        }
+      ]
+    },
+    {
+      "question": "Name a chore kids hate doing.",
+      "answers": [
+        {
+          "text": "Dishes",
+          "points": 32
+        },
+        {
+          "text": "Cleaning Room",
+          "points": 22
+        },
+        {
+          "text": "Taking Out Trash",
+          "points": 15
+        },
+        {
+          "text": "Laundry",
+          "points": 12
+        },
+        {
+          "text": "Vacuuming",
+          "points": 8
+        },
+        {
+          "text": "Mowing Lawn",
+          "points": 6
+        }
+      ]
+    },
+    {
+      "question": "Name a place families go on vacation.",
+      "answers": [
+        {
+          "text": "Beach",
+          "points": 36
+        },
+        {
+          "text": "Disney World",
+          "points": 24
+        },
+        {
+          "text": "Mountains",
+          "points": 14
+        },
+        {
+          "text": "Camping",
+          "points": 10
+        },
+        {
+          "text": "Cruise",
+          "points": 7
+        },
+        {
+          "text": "Grandma's House",
+          "points": 5
+        }
+      ]
+    }
+  ],
+  "fastMoney": [
+    {
+      "question": "Name a subject kids learn in school.",
+      "answers": [
+        {
+          "text": "Math",
+          "points": 40
+        },
+        {
+          "text": "Reading",
+          "points": 20
+        },
+        {
+          "text": "Science",
+          "points": 14
+        },
+        {
+          "text": "History",
+          "points": 10
+        },
+        {
+          "text": "Art",
+          "points": 6
+        },
+        {
+          "text": "Gym",
+          "points": 5
+        },
+        {
+          "text": "Music",
+          "points": 3
+        }
+      ]
+    },
+    {
+      "question": "Name a popular hobby.",
+      "answers": [
+        {
+          "text": "Reading",
+          "points": 30
+        },
+        {
+          "text": "Gardening",
+          "points": 18
+        },
+        {
+          "text": "Cooking",
+          "points": 14
+        },
+        {
+          "text": "Fishing",
+          "points": 10
+        },
+        {
+          "text": "Painting",
+          "points": 8
+        },
+        {
+          "text": "Video Games",
+          "points": 7
+        },
+        {
+          "text": "Sewing",
+          "points": 5
+        },
+        {
+          "text": "Hiking",
+          "points": 4
+        }
+      ]
+    },
+    {
+      "question": "Name a job kids dream of having.",
+      "answers": [
+        {
+          "text": "Doctor",
+          "points": 32
+        },
+        {
+          "text": "Teacher",
+          "points": 20
+        },
+        {
+          "text": "Firefighter",
+          "points": 14
+        },
+        {
+          "text": "Police Officer",
+          "points": 10
+        },
+        {
+          "text": "Astronaut",
+          "points": 8
+        },
+        {
+          "text": "Athlete",
+          "points": 7
+        },
+        {
+          "text": "Veterinarian",
+          "points": 6
+        }
+      ]
+    },
+    {
+      "question": "Name a food people eat for breakfast.",
+      "answers": [
+        {
+          "text": "Eggs",
+          "points": 33
+        },
+        {
+          "text": "Cereal",
+          "points": 25
+        },
+        {
+          "text": "Pancakes",
+          "points": 14
+        },
+        {
+          "text": "Toast",
+          "points": 10
+        },
+        {
+          "text": "Bacon",
+          "points": 8
+        },
+        {
+          "text": "Waffles",
+          "points": 6
+        },
+        {
+          "text": "Oatmeal",
+          "points": 3
+        }
+      ]
+    },
+    {
+      "question": "Tell me something you do on a rainy day.",
+      "answers": [
+        {
+          "text": "Watch TV",
+          "points": 35
+        },
+        {
+          "text": "Read a Book",
+          "points": 20
+        },
+        {
+          "text": "Take a Nap",
+          "points": 14
+        },
+        {
+          "text": "Play Games",
+          "points": 12
+        },
+        {
+          "text": "Bake",
+          "points": 8
+        },
+        {
+          "text": "Stay Inside",
+          "points": 6
+        }
+      ]
+    }
+  ]
+}

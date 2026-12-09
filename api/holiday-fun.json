@@ -1,0 +1,322 @@
+{
+  "id": "holiday-fun",
+  "title": "Holiday Fun",
+  "rounds": [
+    {
+      "question": "Name something you hang on a Christmas tree.",
+      "answers": [
+        {
+          "text": "Ornaments",
+          "points": 40
+        },
+        {
+          "text": "Lights",
+          "points": 28
+        },
+        {
+          "text": "Tinsel",
+          "points": 12
+        },
+        {
+          "text": "Candy Canes",
+          "points": 8
+        },
+        {
+          "text": "Star",
+          "points": 5
+        },
+        {
+          "text": "Garland",
+          "points": 3
+        }
+      ]
+    },
+    {
+      "question": "Name a popular Christmas song.",
+      "answers": [
+        {
+          "text": "Jingle Bells",
+          "points": 30
+        },
+        {
+          "text": "Silent Night",
+          "points": 24
+        },
+        {
+          "text": "Rudolph",
+          "points": 16
+        },
+        {
+          "text": "Frosty the Snowman",
+          "points": 10
+        },
+        {
+          "text": "Deck the Halls",
+          "points": 8
+        },
+        {
+          "text": "White Christmas",
+          "points": 6
+        }
+      ]
+    },
+    {
+      "question": "Name a food served at Christmas dinner.",
+      "answers": [
+        {
+          "text": "Ham",
+          "points": 32
+        },
+        {
+          "text": "Turkey",
+          "points": 28
+        },
+        {
+          "text": "Mashed Potatoes",
+          "points": 12
+        },
+        {
+          "text": "Stuffing",
+          "points": 10
+        },
+        {
+          "text": "Pie",
+          "points": 8
+        },
+        {
+          "text": "Rolls",
+          "points": 6
+        }
+      ]
+    },
+    {
+      "question": "Name a favorite Christmas movie.",
+      "answers": [
+        {
+          "text": "Elf",
+          "points": 30
+        },
+        {
+          "text": "Home Alone",
+          "points": 28
+        },
+        {
+          "text": "The Grinch",
+          "points": 16
+        },
+        {
+          "text": "Polar Express",
+          "points": 10
+        },
+        {
+          "text": "A Christmas Story",
+          "points": 8
+        },
+        {
+          "text": "It's a Wonderful Life",
+          "points": 5
+        }
+      ]
+    },
+    {
+      "question": "Tell me something people do on Christmas morning.",
+      "answers": [
+        {
+          "text": "Open Presents",
+          "points": 45
+        },
+        {
+          "text": "Eat Breakfast",
+          "points": 18
+        },
+        {
+          "text": "Check Stockings",
+          "points": 14
+        },
+        {
+          "text": "Drink Cocoa",
+          "points": 8
+        },
+        {
+          "text": "Take Pictures",
+          "points": 6
+        },
+        {
+          "text": "Wake Up Early",
+          "points": 5
+        }
+      ]
+    }
+  ],
+  "fastMoney": [
+    {
+      "question": "Name something on a kid's Christmas list.",
+      "answers": [
+        {
+          "text": "Toys",
+          "points": 30
+        },
+        {
+          "text": "Video Games",
+          "points": 22
+        },
+        {
+          "text": "Bike",
+          "points": 12
+        },
+        {
+          "text": "Phone",
+          "points": 10
+        },
+        {
+          "text": "Clothes",
+          "points": 8
+        },
+        {
+          "text": "Candy",
+          "points": 6
+        },
+        {
+          "text": "Books",
+          "points": 4
+        },
+        {
+          "text": "Puppy",
+          "points": 4
+        }
+      ]
+    },
+    {
+      "question": "Name a Christmas decoration people put outside their house.",
+      "answers": [
+        {
+          "text": "Lights",
+          "points": 45
+        },
+        {
+          "text": "Inflatables",
+          "points": 15
+        },
+        {
+          "text": "Wreath",
+          "points": 12
+        },
+        {
+          "text": "Reindeer",
+          "points": 9
+        },
+        {
+          "text": "Santa",
+          "points": 6
+        },
+        {
+          "text": "Snowman",
+          "points": 5
+        },
+        {
+          "text": "Nativity",
+          "points": 4
+        }
+      ]
+    },
+    {
+      "question": "Name a Christmas tradition.",
+      "answers": [
+        {
+          "text": "Decorating the Tree",
+          "points": 32
+        },
+        {
+          "text": "Baking Cookies",
+          "points": 22
+        },
+        {
+          "text": "Visiting Family",
+          "points": 14
+        },
+        {
+          "text": "Singing Carols",
+          "points": 10
+        },
+        {
+          "text": "Reading Stories",
+          "points": 8
+        },
+        {
+          "text": "Advent Calendar",
+          "points": 6
+        },
+        {
+          "text": "Secret Santa",
+          "points": 4
+        }
+      ]
+    },
+    {
+      "question": "Name a famous Christmas character.",
+      "answers": [
+        {
+          "text": "Santa",
+          "points": 48
+        },
+        {
+          "text": "Rudolph",
+          "points": 18
+        },
+        {
+          "text": "Grinch",
+          "points": 12
+        },
+        {
+          "text": "Frosty",
+          "points": 8
+        },
+        {
+          "text": "Buddy the Elf",
+          "points": 5
+        },
+        {
+          "text": "Elves",
+          "points": 4
+        },
+        {
+          "text": "Scrooge",
+          "points": 3
+        }
+      ]
+    },
+    {
+      "question": "Name a last-minute Christmas gift.",
+      "answers": [
+        {
+          "text": "Gift Card",
+          "points": 40
+        },
+        {
+          "text": "Socks",
+          "points": 15
+        },
+        {
+          "text": "Candle",
+          "points": 12
+        },
+        {
+          "text": "Chocolate",
+          "points": 10
+        },
+        {
+          "text": "Cash",
+          "points": 8
+        },
+        {
+          "text": "Perfume",
+          "points": 6
+        },
+        {
+          "text": "Mug",
+          "points": 5
+        }
+      ]
+    }
+  ]
+}

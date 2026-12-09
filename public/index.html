@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Family Feud</title>
+<link rel="icon" type="image/svg+xml" href="/static/img/logo-dark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&display=swap">
+<link rel="stylesheet" href="/static/css/ui-tokens.css">
+<link rel="stylesheet" href="/static/css/ui.css">
+<link rel="stylesheet" href="/static/css/base.css">
+<link rel="stylesheet" href="/static/css/feud.css">
+</head>
+<body class="ui">
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<!-- ============ Setup ============ -->
+<div id="screen-setup" class="page-wrap" hidden>
+  <header class="header">
+    <div class="header-left">
+      <img class="brand-logo" src="/static/img/logo-dark.svg" alt="">
+      <span class="logo-text">Family Feud</span>
+    </div>
+    <nav class="header-nav" aria-label="Primary">
+      <button class="nav-tab active" data-nav="setup" aria-current="page">Play</button>
+      <button class="nav-tab" data-nav="admin" id="nav-admin">Manage Surveys</button>
+    </nav>
+    <div class="header-right"></div>
+  </header>
+
+  <div class="body-layout-outer">
+    <div class="hero-card">
+      <div class="hero-left">
+        <div class="hero-title-block">
+          <div class="hero-title">Family Feud</div>
+          <div class="start-row">
+            <button class="btn btn-primary btn-xl" id="btn-start" type="button">Start Game</button>
+            <span class="field-note" id="start-note"></span>
+          </div>
+        </div>
+        <div id="resume-box" class="resume-box" hidden></div>
+      </div>
+    </div>
+
+    <main class="main-column" id="main-content">
+      <div class="setup-grid">
+        <section class="card">
+          <div class="card-header"><h2 class="card-title">Survey</h2>
+            <div class="card-header-right"><button class="btn" id="btn-reload-games" type="button">Reload</button></div></div>
+          <div class="card-body">
+            <label class="field-label" for="sel-game">Survey set</label>
+            <select id="sel-game" class="dropdown wide"></select>
+            <p class="field-note" id="game-info"></p>
+            <p class="notice" id="game-warning" hidden></p>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="card-header"><h2 class="card-title">Teams</h2></div>
+          <div class="card-body">
+            <label class="field-label" for="team0">Team 1 name</label>
+            <input id="team0" class="text-input" type="text" maxlength="24" value="The Reds">
+            <label class="field-label" for="team1">Team 2 name</label>
+            <input id="team1" class="text-input" type="text" maxlength="24" value="The Blues">
+            <div class="opt-row ring-mode"><span>How Players Buzz In</span>
+              <div class="toggle-group toggle-group--small" id="ring-mode"><button class="toggle-pill" data-v="0" type="button">Host Keyboard</button><button class="toggle-pill" data-v="1" type="button">Their Own Phones</button></div></div>
+            <p class="field-note">At the face-off, press <kbd>A</kbd> for Team 1 or <kbd>L</kbd> for Team 2, or let players buzz from their phones.</p>
+            <div id="room-panel" class="room-panel" hidden>
+              <div class="room-code-row">
+                <div><div class="field-label">Game Code</div><div class="room-code" id="room-code">&hellip;</div></div>
+                <div class="room-link-box"><div class="field-label">Player Link <span class="opt-hint">(open it on a phone)</span></div>
+                  <div class="room-link-row"><input class="text-input" id="room-link" readonly placeholder="Getting the player link&hellip;"><button class="btn" id="btn-copy-link" type="button">Copy</button><button class="btn" id="btn-qr-link" type="button">QR Code</button></div><div class="qr-box" id="qr-link" hidden></div></div>
+              </div>
+              <p class="notice" id="room-error" hidden></p>
+              <div id="room-joined" class="room-panel">
+                <div class="field-label">Joined (<span id="room-count">0</span>)</div>
+                <div class="room-teams"><div><div class="rt-h" id="rt-h0">Team 1</div><ul class="room-players" id="room-players0"></ul></div><div><div class="rt-h" id="rt-h1">Team 2</div><ul class="room-players" id="room-players1"></ul></div></div>
+              </div>
+            </div>
+            <div class="room-panel mod-panel">
+              <div class="field-label">Moderator Link <span class="opt-hint">(shows the answers and every host button; keep it away from the players)</span></div>
+              <div class="room-link-row"><input class="text-input" id="mod-link-input" readonly placeholder="Getting the moderator link&hellip;"><button class="btn" id="btn-copy-mod" type="button">Copy</button><button class="btn" id="btn-qr-mod" type="button">QR Code</button></div><div class="qr-box" id="qr-mod" hidden></div>
+              <p class="notice" id="mod-error" hidden></p>
+            </div>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="card-header"><h2 class="card-title">Game Options</h2></div>
+          <div class="card-body opts-grid">
+            <div class="opt-row"><span>Sound Effects</span>
+              <div class="toggle-group toggle-group--small" data-opt-toggle="sound"><button class="toggle-pill" data-v="1" type="button">On</button><button class="toggle-pill" data-v="0" type="button">Off</button></div></div>
+            <div class="opt-row"><span>Show Host Panel on the Game Screen</span>
+              <div class="toggle-group toggle-group--small" data-opt-toggle="hostPanel"><button class="toggle-pill" data-v="1" type="button">On</button><button class="toggle-pill" data-v="0" type="button">Off</button></div></div>
+            <div class="opt-row"><span>Double and Triple Rounds</span>
+              <div class="toggle-group toggle-group--small" data-opt-toggle="multipliers"><button class="toggle-pill" data-v="1" type="button">On</button><button class="toggle-pill" data-v="0" type="button">Off</button></div></div>
+            <div class="opt-row"><span>Play Fast Money</span>
+              <div class="toggle-group toggle-group--small" data-opt-toggle="fastMoney"><button class="toggle-pill" data-v="1" type="button">On</button><button class="toggle-pill" data-v="0" type="button">Off</button></div></div>
+            <div class="opt-row"><label for="opt-target">Fast Money Target Score</label><input id="opt-target" class="num-input" type="number" min="50" max="500" step="5" value="200"></div>
+            <div class="opt-row"><label for="opt-rounds">Number of Rounds</label><input id="opt-rounds" class="num-input" type="number" min="1" max="12" value="5"></div>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="card-header"><h2 class="card-title">How It Plays</h2></div>
+          <div class="card-body how-to">
+            <ol>
+              <li>Each round starts with a face-off: one player from each team buzzes in. The better answer wins it, and the winning team plays or passes.</li>
+              <li>The team in control names answers from the survey board. Three wrong answers (strikes) give the other team one chance to steal.</li>
+              <li>Points are the survey counts. Round 4 scores double and round 5 triple.</li>
+              <li>Fast Money: two players try to score 200 points together across five questions.</li>
+            </ol>
+            <p class="field-note">Tip: open the <strong>Moderator Link</strong> on a phone so only you see the answers while the big screen shows the board.</p>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+</div>
+
+<!-- ============ Survey manager ============ -->
+<div id="screen-admin" class="page-wrap" hidden>
+  <header class="header">
+    <div class="header-left">
+      <img class="brand-logo" src="/static/img/logo-dark.svg" alt="">
+      <span class="logo-text">Family Feud</span>
+    </div>
+    <nav class="header-nav" aria-label="Primary">
+      <button class="nav-tab" data-nav="setup">Play</button>
+      <button class="nav-tab active" data-nav="admin" aria-current="page">Manage Surveys</button>
+    </nav>
+    <div class="header-right"><button class="btn" type="button" id="btn-admin-signout">Lock</button></div>
+  </header>
+  <div class="body-layout-outer">
+    <main class="main-column">
+      <section class="card">
+        <div class="card-header"><h2 class="card-title">Upload Surveys</h2>
+          <div class="card-header-right"><a class="btn" href="/api/admin/template" download>Download Excel Template</a></div></div>
+        <div class="card-body">
+          <p class="field-note">Upload an Excel (.xlsx) or CSV file with one row per answer: Round, Question, Answer and Points. Use the round <b>Fast Money</b> for the Fast Money questions. Uploading to a set that already exists replaces it. Built-in sets can be downloaded, edited and uploaded back to override them.</p>
+          <div class="upload-row">
+            <div><label class="field-label" for="up-set">Survey set name</label>
+              <select id="up-set" class="dropdown wide"></select>
+              <input id="up-name" class="text-input" type="text" maxlength="60" placeholder="New survey set name" hidden></div>
+            <div><label class="field-label" for="up-file">File</label><input id="up-file" type="file" accept=".xlsx,.csv"></div>
+            <button class="btn btn-primary" id="btn-upload" type="button">Upload and Save</button>
+          </div>
+          <div id="upload-result" class="upload-result" hidden></div>
+        </div>
+      </section>
+      <section class="card">
+        <div class="card-header"><h2 class="card-title">Survey Sets</h2></div>
+        <div class="card-body"><div id="sets-table"></div></div>
+      </section>
+      <section class="card" id="preview-card" hidden>
+        <div class="card-header"><h2 class="card-title" id="preview-title">Preview</h2>
+          <div class="card-header-right"><button class="btn" id="btn-close-preview" type="button">Close</button></div></div>
+        <div class="card-body" id="preview-body"></div>
+      </section>
+    </main>
+  </div>
+</div>
+
+<!-- ============ Game ============ -->
+<div id="screen-game" class="ff" hidden>
+  <div id="ff-game-wrap" class="ff-wrap">
+    <div class="ff-main">
+      <header class="ff-bar">
+        <div class="ff-brand"><img src="/static/img/logo-light.svg" alt="" class="ff-logo"><span>FAMILY FEUD</span></div>
+        <div class="ff-round" id="ff-round"></div>
+        <div class="ff-tools">
+          <span class="ff-join" id="ff-join" hidden></span>
+          <button class="ff-tool" id="t-undo" type="button" title="Undo last action (U)">&#8630; Undo</button>
+          <button class="ff-tool" id="t-sound" type="button" title="Sound (M)">&#128266;</button>
+          <button class="ff-tool" id="t-panel" type="button" title="Host panel (H)">Host Panel</button>
+          <button class="ff-tool" id="t-full" type="button" title="Full screen (F)">&#x26F6;</button>
+          <button class="ff-tool" id="t-menu" type="button" title="Menu (Esc)">&#9776; Menu</button>
+        </div>
+      </header>
+      <main class="ff-stage" id="ff-stage"></main>
+    </div>
+    <aside class="ff-panel host" id="ff-panel" hidden><div class="hp-title">Host Panel</div><div class="hp-body"></div></aside>
+  </div>
+  <div class="ff-strike" id="ff-strike" hidden></div>
+</div>
+
+<!-- ============ Player buzzer (phones / laptops) ============ -->
+<div id="screen-player" class="pl" hidden></div>
+
+<!-- ============ Moderator host panel (any device) ============ -->
+<div id="screen-mod" class="host mod" hidden></div>
+
+<dialog id="dlg-menu" class="fj-dialog"></dialog>
+<dialog id="dlg-help" class="fj-dialog"></dialog>
+<dialog id="dlg-mod" class="fj-dialog"></dialog>
+
+<script src="/static/js/qrcode.js"></script>
+<script src="/static/js/common.js"></script>
+<script src="/static/js/engine.js"></script>
+<script src="/static/js/audio.js"></script>
+<script src="/static/js/controls.js"></script>
+<script src="/static/js/remote.js"></script>
+<script src="/static/js/game.js"></script>
+<script src="/static/js/player.js"></script>
+<script src="/static/js/moderator.js"></script>
+<script src="/static/js/app.js"></script>
+</body>
+</html>
