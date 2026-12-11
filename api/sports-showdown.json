@@ -1,0 +1,123 @@
+{
+  "id": "sports-showdown",
+  "title": "Sports Showdown",
+  "rounds": [
+    {
+      "question": "Name a sport you play with a ball.",
+      "answers": [
+        {"text": "Basketball", "points": 30},
+        {"text": "Soccer", "points": 22},
+        {"text": "Baseball", "points": 18},
+        {"text": "Football", "points": 14},
+        {"text": "Tennis", "points": 9},
+        {"text": "Volleyball", "points": 7}
+      ]
+    },
+    {
+      "question": "Name something you'd find at a baseball game.",
+      "answers": [
+        {"text": "Hot Dogs", "points": 34},
+        {"text": "Peanuts", "points": 20},
+        {"text": "Bat", "points": 15},
+        {"text": "Umpire", "points": 12},
+        {"text": "Mascot", "points": 8},
+        {"text": "Foam Finger", "points": 6},
+        {"text": "Cracker Jack", "points": 5}
+      ]
+    },
+    {
+      "question": "Name a piece of equipment you wear to play football.",
+      "answers": [
+        {"text": "Helmet", "points": 45},
+        {"text": "Shoulder Pads", "points": 22},
+        {"text": "Cleats", "points": 14},
+        {"text": "Mouthguard", "points": 9},
+        {"text": "Gloves", "points": 6},
+        {"text": "Jersey", "points": 4}
+      ]
+    },
+    {
+      "question": "Name a famous athlete everyone knows.",
+      "answers": [
+        {"text": "Michael Jordan", "points": 28},
+        {"text": "LeBron James", "points": 20},
+        {"text": "Tom Brady", "points": 16},
+        {"text": "Serena Williams", "points": 12},
+        {"text": "Tiger Woods", "points": 10},
+        {"text": "Muhammad Ali", "points": 8},
+        {"text": "Babe Ruth", "points": 6}
+      ]
+    },
+    {
+      "question": "Name something you do at the Olympics.",
+      "answers": [
+        {"text": "Swim", "points": 26},
+        {"text": "Run", "points": 22},
+        {"text": "Gymnastics", "points": 18},
+        {"text": "Win a Medal", "points": 14},
+        {"text": "Ski", "points": 10},
+        {"text": "Skate", "points": 6},
+        {"text": "Wave a Flag", "points": 4}
+      ]
+    }
+  ],
+  "fastMoney": [
+    {
+      "question": "Name a sport played in the winter.",
+      "answers": [
+        {"text": "Hockey", "points": 30},
+        {"text": "Skiing", "points": 25},
+        {"text": "Basketball", "points": 18},
+        {"text": "Snowboarding", "points": 12},
+        {"text": "Ice Skating", "points": 9},
+        {"text": "Curling", "points": 6}
+      ]
+    },
+    {
+      "question": "Name something a referee carries or uses.",
+      "answers": [
+        {"text": "Whistle", "points": 55},
+        {"text": "Flag", "points": 18},
+        {"text": "Cards", "points": 10},
+        {"text": "Stopwatch", "points": 8},
+        {"text": "Coin", "points": 6},
+        {"text": "Pen", "points": 3}
+      ]
+    },
+    {
+      "question": "Name a sport where you use a racket or club.",
+      "answers": [
+        {"text": "Tennis", "points": 35},
+        {"text": "Golf", "points": 28},
+        {"text": "Badminton", "points": 14},
+        {"text": "Hockey", "points": 10},
+        {"text": "Pickleball", "points": 8},
+        {"text": "Squash", "points": 5}
+      ]
+    },
+    {
+      "question": "Name something fans do at a game.",
+      "answers": [
+        {"text": "Cheer", "points": 40},
+        {"text": "Eat", "points": 20},
+        {"text": "Boo", "points": 14},
+        {"text": "Wave", "points": 10},
+        {"text": "Wear Team Colors", "points": 8},
+        {"text": "Sing", "points": 5},
+        {"text": "Paint Faces", "points": 3}
+      ]
+    },
+    {
+      "question": "Name a place where sports are played.",
+      "answers": [
+        {"text": "Stadium", "points": 32},
+        {"text": "Field", "points": 22},
+        {"text": "Court", "points": 18},
+        {"text": "Gym", "points": 12},
+        {"text": "Arena", "points": 8},
+        {"text": "Pool", "points": 5},
+        {"text": "Track", "points": 3}
+      ]
+    }
+  ]
+}

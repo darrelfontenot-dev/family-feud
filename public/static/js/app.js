@@ -251,7 +251,7 @@
       $('sets-table').innerHTML = '<table class="ui-table"><thead><tr><th>Set</th><th>Rounds</th><th>Fast Money</th><th>Updated</th><th></th></tr></thead><tbody>' +
         r.games.map(function (g) {
           var builtin = (g.source === 'sample');
-          var wasBuiltin = ['family-favorites', 'holiday-fun'].indexOf(g.id) >= 0;
+          var wasBuiltin = ['family-favorites', 'holiday-fun', 'sports-showdown'].indexOf(g.id) >= 0;
           return '<tr><td>' + esc(g.title) + (builtin ? ' <span class="badge-review">Built-In</span>' : '') + '</td><td>' + g.rounds + '</td><td>' + g.fastMoney + '</td>' +
             '<td>' + (g.updated ? esc(g.updated.replace('T', ' ').slice(0, 16)) : '') + '</td><td class="row-actions">' +
             '<button class="btn" data-preview="' + esc(g.id) + '" type="button">Preview</button>' +
