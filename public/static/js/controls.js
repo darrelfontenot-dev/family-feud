@@ -74,7 +74,7 @@
         var f2 = s.fmS;
         if (f2.step === 'p1_input' || f2.step === 'p2_input') {
           main = '<p class="hp-who">' + (f2.step === 'p1_input' ? 'Player 1' : 'Player 2') + ': pick what they said for each question</p>' + fmInputs(s) +
-            '<div class="hp-row">' + btn('fmtimer', [], f2.deadline ? 'Stop Timer' : 'Start Timer (' + (f2.step === 'p1_input' ? 20 : 25) + 's)', '') + btn('advance', [], 'Show the Answers', 'btn-primary', 'Space') + '</div>';
+            '<div class="hp-row">' + btn('fmtimer', [], f2.deadline ? 'Stop Timer' : 'Start Timer (45s)', '') + btn('advance', [], 'Show the Answers', 'btn-primary', 'Space') + '</div>';
         } else if (f2.step === 'done') {
           main = '<p class="hp-who">Total ' + f2.total + ' of ' + f2.target + (f2.total >= f2.target ? ' &mdash; a winner!' : '') + '</p><div class="hp-row">' + btn('advance', [], 'Finish the Game', 'btn-primary', 'Space') + '</div>';
         } else {

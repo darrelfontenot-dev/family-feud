@@ -289,7 +289,7 @@
   Engine.prototype.fmTimer = function () {
     var f = this.s.fmS;
     if (this.s.phase !== 'fm' || !f || (f.step !== 'p1_input' && f.step !== 'p2_input')) return false;
-    f.deadline = f.deadline ? null : Date.now() + (f.step === 'p1_input' ? 20000 : 25000);
+    f.deadline = f.deadline ? null : Date.now() + 45000;
     this._cue(f.deadline ? 'timer' : 'timerstop');
     this._emit();
     return true;
