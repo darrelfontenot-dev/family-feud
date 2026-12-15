@@ -1,0 +1,298 @@
+{
+    "id":  "music-concerts",
+    "title":  "Music and Concerts",
+    "rounds":  [
+                   {
+                       "question":  "Name a musical instrument.",
+                       "answers":  [
+                                       {
+                                           "text":  "Guitar",
+                                           "points":  32
+                                       },
+                                       {
+                                           "text":  "Piano",
+                                           "points":  26
+                                       },
+                                       {
+                                           "text":  "Drums",
+                                           "points":  18
+                                       },
+                                       {
+                                           "text":  "Violin",
+                                           "points":  10
+                                       },
+                                       {
+                                           "text":  "Trumpet",
+                                           "points":  8
+                                       },
+                                       {
+                                           "text":  "Flute",
+                                           "points":  6
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name something you do at a concert.",
+                       "answers":  [
+                                       {
+                                           "text":  "Sing",
+                                           "points":  30
+                                       },
+                                       {
+                                           "text":  "Dance",
+                                           "points":  26
+                                       },
+                                       {
+                                           "text":  "Clap",
+                                           "points":  16
+                                       },
+                                       {
+                                           "text":  "Scream",
+                                           "points":  12
+                                       },
+                                       {
+                                           "text":  "Take Photos",
+                                           "points":  10
+                                       },
+                                       {
+                                           "text":  "Wave Lights",
+                                           "points":  6
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name a music genre.",
+                       "answers":  [
+                                       {
+                                           "text":  "Rock",
+                                           "points":  28
+                                       },
+                                       {
+                                           "text":  "Pop",
+                                           "points":  26
+                                       },
+                                       {
+                                           "text":  "Country",
+                                           "points":  20
+                                       },
+                                       {
+                                           "text":  "Hip-Hop",
+                                           "points":  12
+                                       },
+                                       {
+                                           "text":  "Jazz",
+                                           "points":  8
+                                       },
+                                       {
+                                           "text":  "Classical",
+                                           "points":  6
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name a famous singer.",
+                       "answers":  [
+                                       {
+                                           "text":  "Taylor Swift",
+                                           "points":  26
+                                       },
+                                       {
+                                           "text":  "Beyonce",
+                                           "points":  20
+                                       },
+                                       {
+                                           "text":  "Elvis",
+                                           "points":  18
+                                       },
+                                       {
+                                           "text":  "Michael Jackson",
+                                           "points":  16
+                                       },
+                                       {
+                                           "text":  "Adele",
+                                           "points":  12
+                                       },
+                                       {
+                                           "text":  "Madonna",
+                                           "points":  8
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name a place to listen to music.",
+                       "answers":  [
+                                       {
+                                           "text":  "Car",
+                                           "points":  34
+                                       },
+                                       {
+                                           "text":  "Concert",
+                                           "points":  24
+                                       },
+                                       {
+                                           "text":  "Home",
+                                           "points":  16
+                                       },
+                                       {
+                                           "text":  "Radio",
+                                           "points":  12
+                                       },
+                                       {
+                                           "text":  "Headphones",
+                                           "points":  8
+                                       },
+                                       {
+                                           "text":  "Bar",
+                                           "points":  6
+                                       }
+                                   ]
+                   }
+               ],
+    "fastMoney":  [
+                      {
+                          "question":  "Name something a band has.",
+                          "answers":  [
+                                          {
+                                              "text":  "Drummer",
+                                              "points":  28
+                                          },
+                                          {
+                                              "text":  "Guitarist",
+                                              "points":  26
+                                          },
+                                          {
+                                              "text":  "Singer",
+                                              "points":  24
+                                          },
+                                          {
+                                              "text":  "Bassist",
+                                              "points":  12
+                                          },
+                                          {
+                                              "text":  "Keyboard",
+                                              "points":  6
+                                          },
+                                          {
+                                              "text":  "Fans",
+                                              "points":  4
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name a popular Christmas song.",
+                          "answers":  [
+                                          {
+                                              "text":  "Jingle Bells",
+                                              "points":  30
+                                          },
+                                          {
+                                              "text":  "Silent Night",
+                                              "points":  26
+                                          },
+                                          {
+                                              "text":  "White Christmas",
+                                              "points":  18
+                                          },
+                                          {
+                                              "text":  "Rudolph",
+                                              "points":  14
+                                          },
+                                          {
+                                              "text":  "Jingle Bell Rock",
+                                              "points":  8
+                                          },
+                                          {
+                                              "text":  "Deck the Halls",
+                                              "points":  4
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name something you do when a good song comes on.",
+                          "answers":  [
+                                          {
+                                              "text":  "Dance",
+                                              "points":  36
+                                          },
+                                          {
+                                              "text":  "Sing Along",
+                                              "points":  30
+                                          },
+                                          {
+                                              "text":  "Turn It Up",
+                                              "points":  18
+                                          },
+                                          {
+                                              "text":  "Tap Foot",
+                                              "points":  8
+                                          },
+                                          {
+                                              "text":  "Clap",
+                                              "points":  5
+                                          },
+                                          {
+                                              "text":  "Shazam It",
+                                              "points":  3
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name something you buy at a concert.",
+                          "answers":  [
+                                          {
+                                              "text":  "T-Shirt",
+                                              "points":  36
+                                          },
+                                          {
+                                              "text":  "Beer",
+                                              "points":  22
+                                          },
+                                          {
+                                              "text":  "Poster",
+                                              "points":  16
+                                          },
+                                          {
+                                              "text":  "Water",
+                                              "points":  12
+                                          },
+                                          {
+                                              "text":  "Hat",
+                                              "points":  8
+                                          },
+                                          {
+                                              "text":  "Program",
+                                              "points":  6
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name a TV singing competition.",
+                          "answers":  [
+                                          {
+                                              "text":  "American Idol",
+                                              "points":  34
+                                          },
+                                          {
+                                              "text":  "The Voice",
+                                              "points":  32
+                                          },
+                                          {
+                                              "text":  "X Factor",
+                                              "points":  12
+                                          },
+                                          {
+                                              "text":  "America Has Talent",
+                                              "points":  10
+                                          },
+                                          {
+                                              "text":  "Star Search",
+                                              "points":  7
+                                          },
+                                          {
+                                              "text":  "Making the Band",
+                                              "points":  5
+                                          }
+                                      ]
+                      }
+                  ]
+}

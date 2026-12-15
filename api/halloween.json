@@ -1,0 +1,298 @@
+{
+    "id":  "halloween",
+    "title":  "Halloween",
+    "rounds":  [
+                   {
+                       "question":  "Name a Halloween costume.",
+                       "answers":  [
+                                       {
+                                           "text":  "Witch",
+                                           "points":  26
+                                       },
+                                       {
+                                           "text":  "Ghost",
+                                           "points":  22
+                                       },
+                                       {
+                                           "text":  "Vampire",
+                                           "points":  18
+                                       },
+                                       {
+                                           "text":  "Pirate",
+                                           "points":  14
+                                       },
+                                       {
+                                           "text":  "Zombie",
+                                           "points":  12
+                                       },
+                                       {
+                                           "text":  "Superhero",
+                                           "points":  8
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name a candy you get trick-or-treating.",
+                       "answers":  [
+                                       {
+                                           "text":  "Snickers",
+                                           "points":  24
+                                       },
+                                       {
+                                           "text":  "Reeses",
+                                           "points":  22
+                                       },
+                                       {
+                                           "text":  "Skittles",
+                                           "points":  18
+                                       },
+                                       {
+                                           "text":  "M\u0026Ms",
+                                           "points":  16
+                                       },
+                                       {
+                                           "text":  "Candy Corn",
+                                           "points":  12
+                                       },
+                                       {
+                                           "text":  "Kit Kat",
+                                           "points":  8
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name something scary.",
+                       "answers":  [
+                                       {
+                                           "text":  "Ghost",
+                                           "points":  28
+                                       },
+                                       {
+                                           "text":  "Clown",
+                                           "points":  22
+                                       },
+                                       {
+                                           "text":  "Spider",
+                                           "points":  18
+                                       },
+                                       {
+                                           "text":  "Skeleton",
+                                           "points":  14
+                                       },
+                                       {
+                                           "text":  "Vampire",
+                                           "points":  10
+                                       },
+                                       {
+                                           "text":  "Bat",
+                                           "points":  8
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name something you carve into a pumpkin.",
+                       "answers":  [
+                                       {
+                                           "text":  "Face",
+                                           "points":  42
+                                       },
+                                       {
+                                           "text":  "Scary Eyes",
+                                           "points":  20
+                                       },
+                                       {
+                                           "text":  "Smile",
+                                           "points":  16
+                                       },
+                                       {
+                                           "text":  "Cat",
+                                           "points":  10
+                                       },
+                                       {
+                                           "text":  "Bat",
+                                           "points":  7
+                                       },
+                                       {
+                                           "text":  "Witch",
+                                           "points":  5
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name a Halloween decoration.",
+                       "answers":  [
+                                       {
+                                           "text":  "Pumpkin",
+                                           "points":  34
+                                       },
+                                       {
+                                           "text":  "Spider Web",
+                                           "points":  24
+                                       },
+                                       {
+                                           "text":  "Skeleton",
+                                           "points":  16
+                                       },
+                                       {
+                                           "text":  "Ghost",
+                                           "points":  12
+                                       },
+                                       {
+                                           "text":  "Tombstone",
+                                           "points":  8
+                                       },
+                                       {
+                                           "text":  "Cauliflower",
+                                           "points":  6
+                                       }
+                                   ]
+                   }
+               ],
+    "fastMoney":  [
+                      {
+                          "question":  "Name a famous monster.",
+                          "answers":  [
+                                          {
+                                              "text":  "Dracula",
+                                              "points":  26
+                                          },
+                                          {
+                                              "text":  "Frankenstein",
+                                              "points":  24
+                                          },
+                                          {
+                                              "text":  "Werewolf",
+                                              "points":  20
+                                          },
+                                          {
+                                              "text":  "Mummy",
+                                              "points":  14
+                                          },
+                                          {
+                                              "text":  "Zombie",
+                                              "points":  10
+                                          },
+                                          {
+                                              "text":  "Bigfoot",
+                                              "points":  6
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name something a witch has.",
+                          "answers":  [
+                                          {
+                                              "text":  "Broom",
+                                              "points":  36
+                                          },
+                                          {
+                                              "text":  "Hat",
+                                              "points":  26
+                                          },
+                                          {
+                                              "text":  "Cauldron",
+                                              "points":  18
+                                          },
+                                          {
+                                              "text":  "Black Cat",
+                                              "points":  12
+                                          },
+                                          {
+                                              "text":  "Wart",
+                                              "points":  5
+                                          },
+                                          {
+                                              "text":  "Wand",
+                                              "points":  3
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name a scary movie.",
+                          "answers":  [
+                                          {
+                                              "text":  "Halloween",
+                                              "points":  24
+                                          },
+                                          {
+                                              "text":  "Scream",
+                                              "points":  22
+                                          },
+                                          {
+                                              "text":  "It",
+                                              "points":  18
+                                          },
+                                          {
+                                              "text":  "The Exorcist",
+                                              "points":  14
+                                          },
+                                          {
+                                              "text":  "Friday the 13th",
+                                              "points":  12
+                                          },
+                                          {
+                                              "text":  "Jaws",
+                                              "points":  10
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name a Halloween activity.",
+                          "answers":  [
+                                          {
+                                              "text":  "Trick-or-Treating",
+                                              "points":  40
+                                          },
+                                          {
+                                              "text":  "Costume Party",
+                                              "points":  22
+                                          },
+                                          {
+                                              "text":  "Carve Pumpkins",
+                                              "points":  16
+                                          },
+                                          {
+                                              "text":  "Haunted House",
+                                              "points":  12
+                                          },
+                                          {
+                                              "text":  "Bobbing for Apples",
+                                              "points":  6
+                                          },
+                                          {
+                                              "text":  "Corn Maze",
+                                              "points":  4
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name something you say on Halloween.",
+                          "answers":  [
+                                          {
+                                              "text":  "Trick or Treat",
+                                              "points":  46
+                                          },
+                                          {
+                                              "text":  "Boo",
+                                              "points":  24
+                                          },
+                                          {
+                                              "text":  "Happy Halloween",
+                                              "points":  14
+                                          },
+                                          {
+                                              "text":  "Thank You",
+                                              "points":  8
+                                          },
+                                          {
+                                              "text":  "Scary",
+                                              "points":  5
+                                          },
+                                          {
+                                              "text":  "Give Me Candy",
+                                              "points":  3
+                                          }
+                                      ]
+                      }
+                  ]
+}

@@ -1,0 +1,298 @@
+{
+    "id":  "road-trip",
+    "title":  "Road Trip",
+    "rounds":  [
+                   {
+                       "question":  "Name something you bring on a road trip.",
+                       "answers":  [
+                                       {
+                                           "text":  "Snacks",
+                                           "points":  32
+                                       },
+                                       {
+                                           "text":  "Luggage",
+                                           "points":  22
+                                       },
+                                       {
+                                           "text":  "Music",
+                                           "points":  16
+                                       },
+                                       {
+                                           "text":  "Phone Charger",
+                                           "points":  14
+                                       },
+                                       {
+                                           "text":  "Pillow",
+                                           "points":  9
+                                       },
+                                       {
+                                           "text":  "Map",
+                                           "points":  7
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name a road trip snack.",
+                       "answers":  [
+                                       {
+                                           "text":  "Chips",
+                                           "points":  30
+                                       },
+                                       {
+                                           "text":  "Candy",
+                                           "points":  24
+                                       },
+                                       {
+                                           "text":  "Gum",
+                                           "points":  14
+                                       },
+                                       {
+                                           "text":  "Beef Jerky",
+                                           "points":  12
+                                       },
+                                       {
+                                           "text":  "Soda",
+                                           "points":  11
+                                       },
+                                       {
+                                           "text":  "Fruit",
+                                           "points":  9
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name a reason you stop the car on a road trip.",
+                       "answers":  [
+                                       {
+                                           "text":  "Gas",
+                                           "points":  34
+                                       },
+                                       {
+                                           "text":  "Bathroom",
+                                           "points":  30
+                                       },
+                                       {
+                                           "text":  "Food",
+                                           "points":  16
+                                       },
+                                       {
+                                           "text":  "Sightseeing",
+                                           "points":  10
+                                       },
+                                       {
+                                           "text":  "Stretch",
+                                           "points":  6
+                                       },
+                                       {
+                                           "text":  "Sleep",
+                                           "points":  4
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name something kids ask on a long drive.",
+                       "answers":  [
+                                       {
+                                           "text":  "Are We There Yet",
+                                           "points":  46
+                                       },
+                                       {
+                                           "text":  "Can I Have a Snack",
+                                           "points":  18
+                                       },
+                                       {
+                                           "text":  "I Have to Pee",
+                                           "points":  14
+                                       },
+                                       {
+                                           "text":  "Can I Watch a Movie",
+                                           "points":  10
+                                       },
+                                       {
+                                           "text":  "Where Are We",
+                                           "points":  7
+                                       },
+                                       {
+                                           "text":  "Whats That",
+                                           "points":  5
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name a game you play in the car.",
+                       "answers":  [
+                                       {
+                                           "text":  "I Spy",
+                                           "points":  34
+                                       },
+                                       {
+                                           "text":  "License Plate Game",
+                                           "points":  24
+                                       },
+                                       {
+                                           "text":  "20 Questions",
+                                           "points":  16
+                                       },
+                                       {
+                                           "text":  "Slug Bug",
+                                           "points":  12
+                                       },
+                                       {
+                                           "text":  "Alphabet Game",
+                                           "points":  8
+                                       },
+                                       {
+                                           "text":  "Trivia",
+                                           "points":  6
+                                       }
+                                   ]
+                   }
+               ],
+    "fastMoney":  [
+                      {
+                          "question":  "Name a famous road trip destination.",
+                          "answers":  [
+                                          {
+                                              "text":  "Grand Canyon",
+                                              "points":  26
+                                          },
+                                          {
+                                              "text":  "Las Vegas",
+                                              "points":  22
+                                          },
+                                          {
+                                              "text":  "Disney World",
+                                              "points":  20
+                                          },
+                                          {
+                                              "text":  "Yellowstone",
+                                              "points":  12
+                                          },
+                                          {
+                                              "text":  "Mount Rushmore",
+                                              "points":  11
+                                          },
+                                          {
+                                              "text":  "Route 66",
+                                              "points":  9
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name something you see along the highway.",
+                          "answers":  [
+                                          {
+                                              "text":  "Billboards",
+                                              "points":  30
+                                          },
+                                          {
+                                              "text":  "Trucks",
+                                              "points":  24
+                                          },
+                                          {
+                                              "text":  "Rest Stops",
+                                              "points":  16
+                                          },
+                                          {
+                                              "text":  "Gas Stations",
+                                              "points":  14
+                                          },
+                                          {
+                                              "text":  "Exit Signs",
+                                              "points":  10
+                                          },
+                                          {
+                                              "text":  "Cows",
+                                              "points":  6
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name a fast food chain you stop at on the road.",
+                          "answers":  [
+                                          {
+                                              "text":  "McDonalds",
+                                              "points":  34
+                                          },
+                                          {
+                                              "text":  "Burger King",
+                                              "points":  20
+                                          },
+                                          {
+                                              "text":  "Wendys",
+                                              "points":  16
+                                          },
+                                          {
+                                              "text":  "Subway",
+                                              "points":  12
+                                          },
+                                          {
+                                              "text":  "Taco Bell",
+                                              "points":  10
+                                          },
+                                          {
+                                              "text":  "Chick-fil-A",
+                                              "points":  8
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name something that can go wrong on a road trip.",
+                          "answers":  [
+                                          {
+                                              "text":  "Flat Tire",
+                                              "points":  34
+                                          },
+                                          {
+                                              "text":  "Getting Lost",
+                                              "points":  26
+                                          },
+                                          {
+                                              "text":  "Car Trouble",
+                                              "points":  16
+                                          },
+                                          {
+                                              "text":  "Bad Weather",
+                                              "points":  12
+                                          },
+                                          {
+                                              "text":  "Traffic",
+                                              "points":  8
+                                          },
+                                          {
+                                              "text":  "Running Out of Gas",
+                                              "points":  4
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name someone who picks the music on a road trip.",
+                          "answers":  [
+                                          {
+                                              "text":  "Driver",
+                                              "points":  40
+                                          },
+                                          {
+                                              "text":  "Dad",
+                                              "points":  20
+                                          },
+                                          {
+                                              "text":  "Passenger",
+                                              "points":  16
+                                          },
+                                          {
+                                              "text":  "Mom",
+                                              "points":  12
+                                          },
+                                          {
+                                              "text":  "Kids",
+                                              "points":  8
+                                          },
+                                          {
+                                              "text":  "Whoever Is in Front",
+                                              "points":  4
+                                          }
+                                      ]
+                      }
+                  ]
+}

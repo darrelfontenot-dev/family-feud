@@ -18,6 +18,9 @@ log = logging.getLogger("family-feud")
 BASE_DIR = Path(__file__).resolve().parent
 SOURCE = "supabase"
 BUILTINS = {"family-favorites": "family-favorites.json", "holiday-fun": "holiday-fun.json", "sports-showdown": "sports-showdown.json"}
+BUILTINS.update({i: i + ".json" for i in (
+    "movie-night", "kitchen-cooking", "road-trip", "back-to-school", "pets-animals", "summer-vacation", "halloween", "birthday-party",
+    "office-life", "music-concerts", "fast-food", "at-the-beach", "technology", "weddings", "thanksgiving")})
 _builtin: dict[str, dict[str, Any]] = {}
 
 

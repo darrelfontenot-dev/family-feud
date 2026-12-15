@@ -1,0 +1,298 @@
+{
+    "id":  "office-life",
+    "title":  "Office Life",
+    "rounds":  [
+                   {
+                       "question":  "Name something on an office desk.",
+                       "answers":  [
+                                       {
+                                           "text":  "Computer",
+                                           "points":  32
+                                       },
+                                       {
+                                           "text":  "Phone",
+                                           "points":  22
+                                       },
+                                       {
+                                           "text":  "Stapler",
+                                           "points":  16
+                                       },
+                                       {
+                                           "text":  "Pens",
+                                           "points":  14
+                                       },
+                                       {
+                                           "text":  "Lamp",
+                                           "points":  9
+                                       },
+                                       {
+                                           "text":  "Photos",
+                                           "points":  7
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name something people complain about at work.",
+                       "answers":  [
+                                       {
+                                           "text":  "Boss",
+                                           "points":  34
+                                       },
+                                       {
+                                           "text":  "Pay",
+                                           "points":  24
+                                       },
+                                       {
+                                           "text":  "Meetings",
+                                           "points":  18
+                                       },
+                                       {
+                                           "text":  "Coworkers",
+                                           "points":  12
+                                       },
+                                       {
+                                           "text":  "Commute",
+                                           "points":  8
+                                       },
+                                       {
+                                           "text":  "Hours",
+                                           "points":  4
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name a reason to be late to work.",
+                       "answers":  [
+                                       {
+                                           "text":  "Traffic",
+                                           "points":  46
+                                       },
+                                       {
+                                           "text":  "Overslept",
+                                           "points":  26
+                                       },
+                                       {
+                                           "text":  "Car Trouble",
+                                           "points":  12
+                                       },
+                                       {
+                                           "text":  "Weather",
+                                           "points":  8
+                                       },
+                                       {
+                                           "text":  "Kids",
+                                           "points":  5
+                                       },
+                                       {
+                                           "text":  "Coffee",
+                                           "points":  3
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name a place you find in an office building.",
+                       "answers":  [
+                                       {
+                                           "text":  "Break Room",
+                                           "points":  28
+                                       },
+                                       {
+                                           "text":  "Conference Room",
+                                           "points":  24
+                                       },
+                                       {
+                                           "text":  "Bathroom",
+                                           "points":  18
+                                       },
+                                       {
+                                           "text":  "Elevator",
+                                           "points":  14
+                                       },
+                                       {
+                                           "text":  "Reception",
+                                           "points":  10
+                                       },
+                                       {
+                                           "text":  "Cubicle",
+                                           "points":  6
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name something people do in a boring meeting.",
+                       "answers":  [
+                                       {
+                                           "text":  "Doodle",
+                                           "points":  30
+                                       },
+                                       {
+                                           "text":  "Check Phone",
+                                           "points":  28
+                                       },
+                                       {
+                                           "text":  "Yawn",
+                                           "points":  18
+                                       },
+                                       {
+                                           "text":  "Daydream",
+                                           "points":  12
+                                       },
+                                       {
+                                           "text":  "Fall Asleep",
+                                           "points":  8
+                                       },
+                                       {
+                                           "text":  "Eat",
+                                           "points":  4
+                                       }
+                                   ]
+                   }
+               ],
+    "fastMoney":  [
+                      {
+                          "question":  "Name something that jams in the office.",
+                          "answers":  [
+                                          {
+                                              "text":  "Printer",
+                                              "points":  50
+                                          },
+                                          {
+                                              "text":  "Copier",
+                                              "points":  24
+                                          },
+                                          {
+                                              "text":  "Stapler",
+                                              "points":  12
+                                          },
+                                          {
+                                              "text":  "Door",
+                                              "points":  6
+                                          },
+                                          {
+                                              "text":  "Shredder",
+                                              "points":  5
+                                          },
+                                          {
+                                              "text":  "Elevator",
+                                              "points":  3
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name a drink people have at work.",
+                          "answers":  [
+                                          {
+                                              "text":  "Coffee",
+                                              "points":  56
+                                          },
+                                          {
+                                              "text":  "Water",
+                                              "points":  20
+                                          },
+                                          {
+                                              "text":  "Tea",
+                                              "points":  10
+                                          },
+                                          {
+                                              "text":  "Soda",
+                                              "points":  8
+                                          },
+                                          {
+                                              "text":  "Energy Drink",
+                                              "points":  4
+                                          },
+                                          {
+                                              "text":  "Juice",
+                                              "points":  2
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name a job people dislike.",
+                          "answers":  [
+                                          {
+                                              "text":  "Garbage Collector",
+                                              "points":  24
+                                          },
+                                          {
+                                              "text":  "Telemarketer",
+                                              "points":  20
+                                          },
+                                          {
+                                              "text":  "Dentist",
+                                              "points":  18
+                                          },
+                                          {
+                                              "text":  "Cashier",
+                                              "points":  14
+                                          },
+                                          {
+                                              "text":  "Plumber",
+                                              "points":  14
+                                          },
+                                          {
+                                              "text":  "Politician",
+                                              "points":  10
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name something you do on a lunch break.",
+                          "answers":  [
+                                          {
+                                              "text":  "Eat",
+                                              "points":  42
+                                          },
+                                          {
+                                              "text":  "Check Phone",
+                                              "points":  20
+                                          },
+                                          {
+                                              "text":  "Walk",
+                                              "points":  14
+                                          },
+                                          {
+                                              "text":  "Nap",
+                                              "points":  10
+                                          },
+                                          {
+                                              "text":  "Run Errands",
+                                              "points":  8
+                                          },
+                                          {
+                                              "text":  "Gossip",
+                                              "points":  6
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name an office supply.",
+                          "answers":  [
+                                          {
+                                              "text":  "Stapler",
+                                              "points":  28
+                                          },
+                                          {
+                                              "text":  "Paper",
+                                              "points":  24
+                                          },
+                                          {
+                                              "text":  "Pens",
+                                              "points":  20
+                                          },
+                                          {
+                                              "text":  "Tape",
+                                              "points":  12
+                                          },
+                                          {
+                                              "text":  "Paper Clips",
+                                              "points":  10
+                                          },
+                                          {
+                                              "text":  "Sticky Notes",
+                                              "points":  6
+                                          }
+                                      ]
+                      }
+                  ]
+}

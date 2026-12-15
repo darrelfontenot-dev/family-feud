@@ -1,0 +1,298 @@
+{
+    "id":  "summer-vacation",
+    "title":  "Summer Vacation",
+    "rounds":  [
+                   {
+                       "question":  "Name something you pack for a vacation.",
+                       "answers":  [
+                                       {
+                                           "text":  "Clothes",
+                                           "points":  34
+                                       },
+                                       {
+                                           "text":  "Toiletries",
+                                           "points":  22
+                                       },
+                                       {
+                                           "text":  "Swimsuit",
+                                           "points":  16
+                                       },
+                                       {
+                                           "text":  "Sunscreen",
+                                           "points":  12
+                                       },
+                                       {
+                                           "text":  "Phone Charger",
+                                           "points":  9
+                                       },
+                                       {
+                                           "text":  "Camera",
+                                           "points":  7
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name a summer vacation destination.",
+                       "answers":  [
+                                       {
+                                           "text":  "Beach",
+                                           "points":  34
+                                       },
+                                       {
+                                           "text":  "Disney World",
+                                           "points":  20
+                                       },
+                                       {
+                                           "text":  "Hawaii",
+                                           "points":  16
+                                       },
+                                       {
+                                           "text":  "Mexico",
+                                           "points":  12
+                                       },
+                                       {
+                                           "text":  "Cabin",
+                                           "points":  10
+                                       },
+                                       {
+                                           "text":  "Cruise",
+                                           "points":  8
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name something you do at the beach.",
+                       "answers":  [
+                                       {
+                                           "text":  "Swim",
+                                           "points":  32
+                                       },
+                                       {
+                                           "text":  "Build Sandcastle",
+                                           "points":  22
+                                       },
+                                       {
+                                           "text":  "Sunbathe",
+                                           "points":  20
+                                       },
+                                       {
+                                           "text":  "Collect Shells",
+                                           "points":  12
+                                       },
+                                       {
+                                           "text":  "Play Volleyball",
+                                           "points":  8
+                                       },
+                                       {
+                                           "text":  "Read",
+                                           "points":  6
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name a summer treat.",
+                       "answers":  [
+                                       {
+                                           "text":  "Ice Cream",
+                                           "points":  42
+                                       },
+                                       {
+                                           "text":  "Popsicle",
+                                           "points":  20
+                                       },
+                                       {
+                                           "text":  "Watermelon",
+                                           "points":  16
+                                       },
+                                       {
+                                           "text":  "Lemonade",
+                                           "points":  12
+                                       },
+                                       {
+                                           "text":  "Snow Cone",
+                                           "points":  6
+                                       },
+                                       {
+                                           "text":  "Slushie",
+                                           "points":  4
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name something you get from too much sun.",
+                       "answers":  [
+                                       {
+                                           "text":  "Sunburn",
+                                           "points":  56
+                                       },
+                                       {
+                                           "text":  "Tan",
+                                           "points":  18
+                                       },
+                                       {
+                                           "text":  "Freckles",
+                                           "points":  10
+                                       },
+                                       {
+                                           "text":  "Headache",
+                                           "points":  8
+                                       },
+                                       {
+                                           "text":  "Dehydration",
+                                           "points":  5
+                                       },
+                                       {
+                                           "text":  "Peeling",
+                                           "points":  3
+                                       }
+                                   ]
+                   }
+               ],
+    "fastMoney":  [
+                      {
+                          "question":  "Name a summer sport or activity.",
+                          "answers":  [
+                                          {
+                                              "text":  "Swimming",
+                                              "points":  30
+                                          },
+                                          {
+                                              "text":  "Baseball",
+                                              "points":  22
+                                          },
+                                          {
+                                              "text":  "Camping",
+                                              "points":  16
+                                          },
+                                          {
+                                              "text":  "Biking",
+                                              "points":  14
+                                          },
+                                          {
+                                              "text":  "Volleyball",
+                                              "points":  10
+                                          },
+                                          {
+                                              "text":  "Fishing",
+                                              "points":  8
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name something you find at a hotel.",
+                          "answers":  [
+                                          {
+                                              "text":  "Bed",
+                                              "points":  30
+                                          },
+                                          {
+                                              "text":  "Pool",
+                                              "points":  24
+                                          },
+                                          {
+                                              "text":  "Towels",
+                                              "points":  18
+                                          },
+                                          {
+                                              "text":  "Mini Fridge",
+                                              "points":  12
+                                          },
+                                          {
+                                              "text":  "Front Desk",
+                                              "points":  10
+                                          },
+                                          {
+                                              "text":  "Ice Machine",
+                                              "points":  6
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name a souvenir people bring home.",
+                          "answers":  [
+                                          {
+                                              "text":  "T-Shirt",
+                                              "points":  32
+                                          },
+                                          {
+                                              "text":  "Magnet",
+                                              "points":  24
+                                          },
+                                          {
+                                              "text":  "Postcard",
+                                              "points":  16
+                                          },
+                                          {
+                                              "text":  "Keychain",
+                                              "points":  12
+                                          },
+                                          {
+                                              "text":  "Snow Globe",
+                                              "points":  9
+                                          },
+                                          {
+                                              "text":  "Shot Glass",
+                                              "points":  7
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name something that ruins a vacation.",
+                          "answers":  [
+                                          {
+                                              "text":  "Rain",
+                                              "points":  34
+                                          },
+                                          {
+                                              "text":  "Lost Luggage",
+                                              "points":  24
+                                          },
+                                          {
+                                              "text":  "Sickness",
+                                              "points":  16
+                                          },
+                                          {
+                                              "text":  "Delayed Flight",
+                                              "points":  14
+                                          },
+                                          {
+                                              "text":  "Bad Hotel",
+                                              "points":  8
+                                          },
+                                          {
+                                              "text":  "Sunburn",
+                                              "points":  4
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name a way to travel on vacation.",
+                          "answers":  [
+                                          {
+                                              "text":  "Plane",
+                                              "points":  42
+                                          },
+                                          {
+                                              "text":  "Car",
+                                              "points":  28
+                                          },
+                                          {
+                                              "text":  "Cruise Ship",
+                                              "points":  12
+                                          },
+                                          {
+                                              "text":  "Train",
+                                              "points":  10
+                                          },
+                                          {
+                                              "text":  "Bus",
+                                              "points":  5
+                                          },
+                                          {
+                                              "text":  "RV",
+                                              "points":  3
+                                          }
+                                      ]
+                      }
+                  ]
+}

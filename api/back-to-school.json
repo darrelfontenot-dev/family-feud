@@ -1,0 +1,298 @@
+{
+    "id":  "back-to-school",
+    "title":  "Back to School",
+    "rounds":  [
+                   {
+                       "question":  "Name something in a student backpack.",
+                       "answers":  [
+                                       {
+                                           "text":  "Notebook",
+                                           "points":  28
+                                       },
+                                       {
+                                           "text":  "Pencils",
+                                           "points":  24
+                                       },
+                                       {
+                                           "text":  "Textbooks",
+                                           "points":  18
+                                       },
+                                       {
+                                           "text":  "Lunch",
+                                           "points":  14
+                                       },
+                                       {
+                                           "text":  "Pens",
+                                           "points":  9
+                                       },
+                                       {
+                                           "text":  "Calculator",
+                                           "points":  7
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name a school subject.",
+                       "answers":  [
+                                       {
+                                           "text":  "Math",
+                                           "points":  32
+                                       },
+                                       {
+                                           "text":  "Science",
+                                           "points":  22
+                                       },
+                                       {
+                                           "text":  "English",
+                                           "points":  18
+                                       },
+                                       {
+                                           "text":  "History",
+                                           "points":  14
+                                       },
+                                       {
+                                           "text":  "Art",
+                                           "points":  8
+                                       },
+                                       {
+                                           "text":  "Gym",
+                                           "points":  6
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name a place at school where kids eat or hang out.",
+                       "answers":  [
+                                       {
+                                           "text":  "Cafeteria",
+                                           "points":  42
+                                       },
+                                       {
+                                           "text":  "Playground",
+                                           "points":  20
+                                       },
+                                       {
+                                           "text":  "Gym",
+                                           "points":  14
+                                       },
+                                       {
+                                           "text":  "Library",
+                                           "points":  10
+                                       },
+                                       {
+                                           "text":  "Hallway",
+                                           "points":  8
+                                       },
+                                       {
+                                           "text":  "Courtyard",
+                                           "points":  6
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name something a teacher says.",
+                       "answers":  [
+                                       {
+                                           "text":  "Be Quiet",
+                                           "points":  28
+                                       },
+                                       {
+                                           "text":  "Open Your Books",
+                                           "points":  22
+                                       },
+                                       {
+                                           "text":  "Homework Due",
+                                           "points":  20
+                                       },
+                                       {
+                                           "text":  "Sit Down",
+                                           "points":  14
+                                       },
+                                       {
+                                           "text":  "Raise Your Hand",
+                                           "points":  10
+                                       },
+                                       {
+                                           "text":  "Pop Quiz",
+                                           "points":  6
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name an excuse for not doing homework.",
+                       "answers":  [
+                                       {
+                                           "text":  "Dog Ate It",
+                                           "points":  34
+                                       },
+                                       {
+                                           "text":  "Forgot It",
+                                           "points":  26
+                                       },
+                                       {
+                                           "text":  "Left It at Home",
+                                           "points":  16
+                                       },
+                                       {
+                                           "text":  "Was Sick",
+                                           "points":  12
+                                       },
+                                       {
+                                           "text":  "No Time",
+                                           "points":  8
+                                       },
+                                       {
+                                           "text":  "Lost It",
+                                           "points":  4
+                                       }
+                                   ]
+                   }
+               ],
+    "fastMoney":  [
+                      {
+                          "question":  "Name a school supply that runs out.",
+                          "answers":  [
+                                          {
+                                              "text":  "Pencils",
+                                              "points":  30
+                                          },
+                                          {
+                                              "text":  "Paper",
+                                              "points":  24
+                                          },
+                                          {
+                                              "text":  "Glue",
+                                              "points":  16
+                                          },
+                                          {
+                                              "text":  "Pens",
+                                              "points":  14
+                                          },
+                                          {
+                                              "text":  "Erasers",
+                                              "points":  10
+                                          },
+                                          {
+                                              "text":  "Markers",
+                                              "points":  6
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name something you do in gym class.",
+                          "answers":  [
+                                          {
+                                              "text":  "Run",
+                                              "points":  30
+                                          },
+                                          {
+                                              "text":  "Dodgeball",
+                                              "points":  26
+                                          },
+                                          {
+                                              "text":  "Stretch",
+                                              "points":  14
+                                          },
+                                          {
+                                              "text":  "Climb Rope",
+                                              "points":  12
+                                          },
+                                          {
+                                              "text":  "Push-ups",
+                                              "points":  10
+                                          },
+                                          {
+                                              "text":  "Play Basketball",
+                                              "points":  8
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name a school lunch food.",
+                          "answers":  [
+                                          {
+                                              "text":  "Pizza",
+                                              "points":  34
+                                          },
+                                          {
+                                              "text":  "Chicken Nuggets",
+                                              "points":  22
+                                          },
+                                          {
+                                              "text":  "Sandwich",
+                                              "points":  16
+                                          },
+                                          {
+                                              "text":  "Mac and Cheese",
+                                              "points":  12
+                                          },
+                                          {
+                                              "text":  "Tacos",
+                                              "points":  9
+                                          },
+                                          {
+                                              "text":  "Salad",
+                                              "points":  7
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name something that gives you school anxiety.",
+                          "answers":  [
+                                          {
+                                              "text":  "Tests",
+                                              "points":  36
+                                          },
+                                          {
+                                              "text":  "Presentations",
+                                              "points":  24
+                                          },
+                                          {
+                                              "text":  "Bullies",
+                                              "points":  14
+                                          },
+                                          {
+                                              "text":  "Homework",
+                                              "points":  12
+                                          },
+                                          {
+                                              "text":  "New Teacher",
+                                              "points":  8
+                                          },
+                                          {
+                                              "text":  "Dodgeball",
+                                              "points":  6
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name something a school bus has.",
+                          "answers":  [
+                                          {
+                                              "text":  "Seats",
+                                              "points":  30
+                                          },
+                                          {
+                                              "text":  "Driver",
+                                              "points":  26
+                                          },
+                                          {
+                                              "text":  "Stop Sign",
+                                              "points":  16
+                                          },
+                                          {
+                                              "text":  "Windows",
+                                              "points":  12
+                                          },
+                                          {
+                                              "text":  "Flashing Lights",
+                                              "points":  10
+                                          },
+                                          {
+                                              "text":  "Emergency Door",
+                                              "points":  6
+                                          }
+                                      ]
+                      }
+                  ]
+}

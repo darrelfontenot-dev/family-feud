@@ -1,0 +1,298 @@
+{
+    "id":  "kitchen-cooking",
+    "title":  "Kitchen and Cooking",
+    "rounds":  [
+                   {
+                       "question":  "Name something you find in every kitchen.",
+                       "answers":  [
+                                       {
+                                           "text":  "Refrigerator",
+                                           "points":  30
+                                       },
+                                       {
+                                           "text":  "Stove",
+                                           "points":  26
+                                       },
+                                       {
+                                           "text":  "Sink",
+                                           "points":  18
+                                       },
+                                       {
+                                           "text":  "Microwave",
+                                           "points":  12
+                                       },
+                                       {
+                                           "text":  "Toaster",
+                                           "points":  8
+                                       },
+                                       {
+                                           "text":  "Dishwasher",
+                                           "points":  6
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name a spice or seasoning.",
+                       "answers":  [
+                                       {
+                                           "text":  "Salt",
+                                           "points":  34
+                                       },
+                                       {
+                                           "text":  "Pepper",
+                                           "points":  28
+                                       },
+                                       {
+                                           "text":  "Garlic",
+                                           "points":  14
+                                       },
+                                       {
+                                           "text":  "Paprika",
+                                           "points":  10
+                                       },
+                                       {
+                                           "text":  "Cinnamon",
+                                           "points":  8
+                                       },
+                                       {
+                                           "text":  "Oregano",
+                                           "points":  6
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name something you cook on the grill.",
+                       "answers":  [
+                                       {
+                                           "text":  "Burgers",
+                                           "points":  32
+                                       },
+                                       {
+                                           "text":  "Hot Dogs",
+                                           "points":  24
+                                       },
+                                       {
+                                           "text":  "Steak",
+                                           "points":  20
+                                       },
+                                       {
+                                           "text":  "Chicken",
+                                           "points":  12
+                                       },
+                                       {
+                                           "text":  "Corn",
+                                           "points":  7
+                                       },
+                                       {
+                                           "text":  "Ribs",
+                                           "points":  5
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name a kitchen appliance that makes noise.",
+                       "answers":  [
+                                       {
+                                           "text":  "Blender",
+                                           "points":  30
+                                       },
+                                       {
+                                           "text":  "Microwave",
+                                           "points":  24
+                                       },
+                                       {
+                                           "text":  "Mixer",
+                                           "points":  16
+                                       },
+                                       {
+                                           "text":  "Dishwasher",
+                                           "points":  14
+                                       },
+                                       {
+                                           "text":  "Garbage Disposal",
+                                           "points":  10
+                                       },
+                                       {
+                                           "text":  "Coffee Maker",
+                                           "points":  6
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name something people burn while cooking.",
+                       "answers":  [
+                                       {
+                                           "text":  "Toast",
+                                           "points":  30
+                                       },
+                                       {
+                                           "text":  "Rice",
+                                           "points":  20
+                                       },
+                                       {
+                                           "text":  "Bacon",
+                                           "points":  18
+                                       },
+                                       {
+                                           "text":  "Cookies",
+                                           "points":  14
+                                       },
+                                       {
+                                           "text":  "Pasta",
+                                           "points":  10
+                                       },
+                                       {
+                                           "text":  "Garlic Bread",
+                                           "points":  8
+                                       }
+                                   ]
+                   }
+               ],
+    "fastMoney":  [
+                      {
+                          "question":  "Name a food you can make for breakfast.",
+                          "answers":  [
+                                          {
+                                              "text":  "Eggs",
+                                              "points":  34
+                                          },
+                                          {
+                                              "text":  "Pancakes",
+                                              "points":  24
+                                          },
+                                          {
+                                              "text":  "Bacon",
+                                              "points":  16
+                                          },
+                                          {
+                                              "text":  "Waffles",
+                                              "points":  12
+                                          },
+                                          {
+                                              "text":  "Oatmeal",
+                                              "points":  8
+                                          },
+                                          {
+                                              "text":  "French Toast",
+                                              "points":  6
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name something you cut with a knife in the kitchen.",
+                          "answers":  [
+                                          {
+                                              "text":  "Vegetables",
+                                              "points":  28
+                                          },
+                                          {
+                                              "text":  "Meat",
+                                              "points":  24
+                                          },
+                                          {
+                                              "text":  "Bread",
+                                              "points":  18
+                                          },
+                                          {
+                                              "text":  "Onions",
+                                              "points":  14
+                                          },
+                                          {
+                                              "text":  "Cheese",
+                                              "points":  10
+                                          },
+                                          {
+                                              "text":  "Fruit",
+                                              "points":  6
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name a utensil you use to cook.",
+                          "answers":  [
+                                          {
+                                              "text":  "Spatula",
+                                              "points":  30
+                                          },
+                                          {
+                                              "text":  "Spoon",
+                                              "points":  24
+                                          },
+                                          {
+                                              "text":  "Whisk",
+                                              "points":  16
+                                          },
+                                          {
+                                              "text":  "Tongs",
+                                              "points":  14
+                                          },
+                                          {
+                                              "text":  "Ladle",
+                                              "points":  10
+                                          },
+                                          {
+                                              "text":  "Fork",
+                                              "points":  6
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name a food that is hard to cook perfectly.",
+                          "answers":  [
+                                          {
+                                              "text":  "Steak",
+                                              "points":  30
+                                          },
+                                          {
+                                              "text":  "Eggs",
+                                              "points":  22
+                                          },
+                                          {
+                                              "text":  "Rice",
+                                              "points":  18
+                                          },
+                                          {
+                                              "text":  "Turkey",
+                                              "points":  14
+                                          },
+                                          {
+                                              "text":  "Pasta",
+                                              "points":  9
+                                          },
+                                          {
+                                              "text":  "Fish",
+                                              "points":  7
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name something you do before you eat dinner.",
+                          "answers":  [
+                                          {
+                                              "text":  "Wash Hands",
+                                              "points":  32
+                                          },
+                                          {
+                                              "text":  "Set the Table",
+                                              "points":  26
+                                          },
+                                          {
+                                              "text":  "Say Grace",
+                                              "points":  16
+                                          },
+                                          {
+                                              "text":  "Cook",
+                                              "points":  12
+                                          },
+                                          {
+                                              "text":  "Pour Drinks",
+                                              "points":  8
+                                          },
+                                          {
+                                              "text":  "Call Everyone",
+                                              "points":  6
+                                          }
+                                      ]
+                      }
+                  ]
+}

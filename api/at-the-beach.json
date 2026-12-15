@@ -1,0 +1,298 @@
+{
+    "id":  "at-the-beach",
+    "title":  "At the Beach",
+    "rounds":  [
+                   {
+                       "question":  "Name something you bring to the beach.",
+                       "answers":  [
+                                       {
+                                           "text":  "Towel",
+                                           "points":  34
+                                       },
+                                       {
+                                           "text":  "Sunscreen",
+                                           "points":  26
+                                       },
+                                       {
+                                           "text":  "Umbrella",
+                                           "points":  14
+                                       },
+                                       {
+                                           "text":  "Cooler",
+                                           "points":  10
+                                       },
+                                       {
+                                           "text":  "Chair",
+                                           "points":  9
+                                       },
+                                       {
+                                           "text":  "Sunglasses",
+                                           "points":  7
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name something you find in the sand.",
+                       "answers":  [
+                                       {
+                                           "text":  "Shells",
+                                           "points":  36
+                                       },
+                                       {
+                                           "text":  "Crabs",
+                                           "points":  20
+                                       },
+                                       {
+                                           "text":  "Rocks",
+                                           "points":  14
+                                       },
+                                       {
+                                           "text":  "Seaweed",
+                                           "points":  12
+                                       },
+                                       {
+                                           "text":  "Starfish",
+                                           "points":  10
+                                       },
+                                       {
+                                           "text":  "Trash",
+                                           "points":  8
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name a sea creature.",
+                       "answers":  [
+                                       {
+                                           "text":  "Shark",
+                                           "points":  28
+                                       },
+                                       {
+                                           "text":  "Dolphin",
+                                           "points":  24
+                                       },
+                                       {
+                                           "text":  "Whale",
+                                           "points":  18
+                                       },
+                                       {
+                                           "text":  "Octopus",
+                                           "points":  14
+                                       },
+                                       {
+                                           "text":  "Jellyfish",
+                                           "points":  10
+                                       },
+                                       {
+                                           "text":  "Crab",
+                                           "points":  6
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name something you wear to the beach.",
+                       "answers":  [
+                                       {
+                                           "text":  "Swimsuit",
+                                           "points":  44
+                                       },
+                                       {
+                                           "text":  "Flip Flops",
+                                           "points":  22
+                                       },
+                                       {
+                                           "text":  "Sunglasses",
+                                           "points":  14
+                                       },
+                                       {
+                                           "text":  "Hat",
+                                           "points":  10
+                                       },
+                                       {
+                                           "text":  "Cover-Up",
+                                           "points":  6
+                                       },
+                                       {
+                                           "text":  "Shorts",
+                                           "points":  4
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name something that can ruin a beach day.",
+                       "answers":  [
+                                       {
+                                           "text":  "Rain",
+                                           "points":  36
+                                       },
+                                       {
+                                           "text":  "Jellyfish",
+                                           "points":  20
+                                       },
+                                       {
+                                           "text":  "Sunburn",
+                                           "points":  16
+                                       },
+                                       {
+                                           "text":  "Crowds",
+                                           "points":  12
+                                       },
+                                       {
+                                           "text":  "Wind",
+                                           "points":  10
+                                       },
+                                       {
+                                           "text":  "Sharks",
+                                           "points":  6
+                                       }
+                                   ]
+                   }
+               ],
+    "fastMoney":  [
+                      {
+                          "question":  "Name a beach game.",
+                          "answers":  [
+                                          {
+                                              "text":  "Volleyball",
+                                              "points":  36
+                                          },
+                                          {
+                                              "text":  "Frisbee",
+                                              "points":  22
+                                          },
+                                          {
+                                              "text":  "Paddleball",
+                                              "points":  14
+                                          },
+                                          {
+                                              "text":  "Sandcastle",
+                                              "points":  12
+                                          },
+                                          {
+                                              "text":  "Football",
+                                              "points":  10
+                                          },
+                                          {
+                                              "text":  "Bocce",
+                                              "points":  6
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name something you do in the ocean.",
+                          "answers":  [
+                                          {
+                                              "text":  "Swim",
+                                              "points":  36
+                                          },
+                                          {
+                                              "text":  "Surf",
+                                              "points":  24
+                                          },
+                                          {
+                                              "text":  "Snorkel",
+                                              "points":  14
+                                          },
+                                          {
+                                              "text":  "Boogie Board",
+                                              "points":  12
+                                          },
+                                          {
+                                              "text":  "Fish",
+                                              "points":  8
+                                          },
+                                          {
+                                              "text":  "Float",
+                                              "points":  6
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name a food you eat at the beach.",
+                          "answers":  [
+                                          {
+                                              "text":  "Sandwiches",
+                                              "points":  28
+                                          },
+                                          {
+                                              "text":  "Watermelon",
+                                              "points":  22
+                                          },
+                                          {
+                                              "text":  "Chips",
+                                              "points":  18
+                                          },
+                                          {
+                                              "text":  "Hot Dogs",
+                                              "points":  14
+                                          },
+                                          {
+                                              "text":  "Ice Cream",
+                                              "points":  12
+                                          },
+                                          {
+                                              "text":  "Fruit",
+                                              "points":  6
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name something lifeguards do.",
+                          "answers":  [
+                                          {
+                                              "text":  "Watch Swimmers",
+                                              "points":  40
+                                          },
+                                          {
+                                              "text":  "Blow Whistle",
+                                              "points":  20
+                                          },
+                                          {
+                                              "text":  "Rescue",
+                                              "points":  18
+                                          },
+                                          {
+                                              "text":  "Sit in Tower",
+                                              "points":  10
+                                          },
+                                          {
+                                              "text":  "Warn About Riptides",
+                                              "points":  7
+                                          },
+                                          {
+                                              "text":  "Give First Aid",
+                                              "points":  5
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name something that gets stuck to you at the beach.",
+                          "answers":  [
+                                          {
+                                              "text":  "Sand",
+                                              "points":  70
+                                          },
+                                          {
+                                              "text":  "Seaweed",
+                                              "points":  12
+                                          },
+                                          {
+                                              "text":  "Salt",
+                                              "points":  6
+                                          },
+                                          {
+                                              "text":  "Jellyfish",
+                                              "points":  5
+                                          },
+                                          {
+                                              "text":  "Tar",
+                                              "points":  4
+                                          },
+                                          {
+                                              "text":  "Sunscreen",
+                                              "points":  3
+                                          }
+                                      ]
+                      }
+                  ]
+}

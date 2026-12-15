@@ -1,0 +1,298 @@
+{
+    "id":  "thanksgiving",
+    "title":  "Thanksgiving",
+    "rounds":  [
+                   {
+                       "question":  "Name a Thanksgiving food.",
+                       "answers":  [
+                                       {
+                                           "text":  "Turkey",
+                                           "points":  36
+                                       },
+                                       {
+                                           "text":  "Stuffing",
+                                           "points":  20
+                                       },
+                                       {
+                                           "text":  "Mashed Potatoes",
+                                           "points":  16
+                                       },
+                                       {
+                                           "text":  "Pumpkin Pie",
+                                           "points":  12
+                                       },
+                                       {
+                                           "text":  "Cranberry Sauce",
+                                           "points":  10
+                                       },
+                                       {
+                                           "text":  "Gravy",
+                                           "points":  6
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name something people are thankful for.",
+                       "answers":  [
+                                       {
+                                           "text":  "Family",
+                                           "points":  46
+                                       },
+                                       {
+                                           "text":  "Health",
+                                           "points":  20
+                                       },
+                                       {
+                                           "text":  "Friends",
+                                           "points":  14
+                                       },
+                                       {
+                                           "text":  "Home",
+                                           "points":  10
+                                       },
+                                       {
+                                           "text":  "Food",
+                                           "points":  6
+                                       },
+                                       {
+                                           "text":  "Job",
+                                           "points":  4
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name a Thanksgiving dessert.",
+                       "answers":  [
+                                       {
+                                           "text":  "Pumpkin Pie",
+                                           "points":  46
+                                       },
+                                       {
+                                           "text":  "Apple Pie",
+                                           "points":  22
+                                       },
+                                       {
+                                           "text":  "Pecan Pie",
+                                           "points":  16
+                                       },
+                                       {
+                                           "text":  "Sweet Potato Pie",
+                                           "points":  8
+                                       },
+                                       {
+                                           "text":  "Cheesecake",
+                                           "points":  5
+                                       },
+                                       {
+                                           "text":  "Cookies",
+                                           "points":  3
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name something people do after Thanksgiving dinner.",
+                       "answers":  [
+                                       {
+                                           "text":  "Nap",
+                                           "points":  34
+                                       },
+                                       {
+                                           "text":  "Watch Football",
+                                           "points":  28
+                                       },
+                                       {
+                                           "text":  "Do Dishes",
+                                           "points":  16
+                                       },
+                                       {
+                                           "text":  "Eat Pie",
+                                           "points":  12
+                                       },
+                                       {
+                                           "text":  "Play Games",
+                                           "points":  6
+                                       },
+                                       {
+                                           "text":  "Go Shopping",
+                                           "points":  4
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name a Thanksgiving side dish.",
+                       "answers":  [
+                                       {
+                                           "text":  "Mashed Potatoes",
+                                           "points":  30
+                                       },
+                                       {
+                                           "text":  "Stuffing",
+                                           "points":  26
+                                       },
+                                       {
+                                           "text":  "Green Bean Casserole",
+                                           "points":  16
+                                       },
+                                       {
+                                           "text":  "Corn",
+                                           "points":  12
+                                       },
+                                       {
+                                           "text":  "Rolls",
+                                           "points":  10
+                                       },
+                                       {
+                                           "text":  "Yams",
+                                           "points":  6
+                                       }
+                                   ]
+                   }
+               ],
+    "fastMoney":  [
+                      {
+                          "question":  "Name something associated with Pilgrims.",
+                          "answers":  [
+                                          {
+                                              "text":  "Mayflower",
+                                              "points":  34
+                                          },
+                                          {
+                                              "text":  "Turkey",
+                                              "points":  20
+                                          },
+                                          {
+                                              "text":  "Buckles",
+                                              "points":  14
+                                          },
+                                          {
+                                              "text":  "Plymouth Rock",
+                                              "points":  12
+                                          },
+                                          {
+                                              "text":  "Native Americans",
+                                              "points":  12
+                                          },
+                                          {
+                                              "text":  "Hats",
+                                              "points":  8
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name something you do on Black Friday.",
+                          "answers":  [
+                                          {
+                                              "text":  "Shop",
+                                              "points":  50
+                                          },
+                                          {
+                                              "text":  "Wait in Line",
+                                              "points":  20
+                                          },
+                                          {
+                                              "text":  "Buy TVs",
+                                              "points":  12
+                                          },
+                                          {
+                                              "text":  "Fight",
+                                              "points":  8
+                                          },
+                                          {
+                                              "text":  "Sleep",
+                                              "points":  6
+                                          },
+                                          {
+                                              "text":  "Online Shop",
+                                              "points":  4
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name a Thanksgiving tradition.",
+                          "answers":  [
+                                          {
+                                              "text":  "Football",
+                                              "points":  30
+                                          },
+                                          {
+                                              "text":  "Parade",
+                                              "points":  26
+                                          },
+                                          {
+                                              "text":  "Saying Grace",
+                                              "points":  20
+                                          },
+                                          {
+                                              "text":  "Pardon Turkey",
+                                              "points":  12
+                                          },
+                                          {
+                                              "text":  "Wishbone",
+                                              "points":  8
+                                          },
+                                          {
+                                              "text":  "Going Around Table",
+                                              "points":  4
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name something that can go wrong cooking a turkey.",
+                          "answers":  [
+                                          {
+                                              "text":  "Burn It",
+                                              "points":  34
+                                          },
+                                          {
+                                              "text":  "Dry",
+                                              "points":  26
+                                          },
+                                          {
+                                              "text":  "Undercooked",
+                                              "points":  20
+                                          },
+                                          {
+                                              "text":  "Frozen",
+                                              "points":  10
+                                          },
+                                          {
+                                              "text":  "Drop It",
+                                              "points":  6
+                                          },
+                                          {
+                                              "text":  "Fire",
+                                              "points":  4
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name a person who comes to Thanksgiving dinner.",
+                          "answers":  [
+                                          {
+                                              "text":  "Grandma",
+                                              "points":  30
+                                          },
+                                          {
+                                              "text":  "Aunt",
+                                              "points":  22
+                                          },
+                                          {
+                                              "text":  "Uncle",
+                                              "points":  18
+                                          },
+                                          {
+                                              "text":  "Cousin",
+                                              "points":  14
+                                          },
+                                          {
+                                              "text":  "Grandpa",
+                                              "points":  10
+                                          },
+                                          {
+                                              "text":  "In-Laws",
+                                              "points":  6
+                                          }
+                                      ]
+                      }
+                  ]
+}

@@ -1,0 +1,298 @@
+{
+    "id":  "pets-animals",
+    "title":  "Pets and Animals",
+    "rounds":  [
+                   {
+                       "question":  "Name a popular pet.",
+                       "answers":  [
+                                       {
+                                           "text":  "Dog",
+                                           "points":  46
+                                       },
+                                       {
+                                           "text":  "Cat",
+                                           "points":  36
+                                       },
+                                       {
+                                           "text":  "Fish",
+                                           "points":  8
+                                       },
+                                       {
+                                           "text":  "Bird",
+                                           "points":  5
+                                       },
+                                       {
+                                           "text":  "Hamster",
+                                           "points":  3
+                                       },
+                                       {
+                                           "text":  "Rabbit",
+                                           "points":  2
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name a name you give a dog.",
+                       "answers":  [
+                                       {
+                                           "text":  "Max",
+                                           "points":  26
+                                       },
+                                       {
+                                           "text":  "Buddy",
+                                           "points":  22
+                                       },
+                                       {
+                                           "text":  "Bella",
+                                           "points":  18
+                                       },
+                                       {
+                                           "text":  "Charlie",
+                                           "points":  14
+                                       },
+                                       {
+                                           "text":  "Lucy",
+                                           "points":  12
+                                       },
+                                       {
+                                           "text":  "Rex",
+                                           "points":  8
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name something a dog does that annoys people.",
+                       "answers":  [
+                                       {
+                                           "text":  "Barks",
+                                           "points":  34
+                                       },
+                                       {
+                                           "text":  "Chews Shoes",
+                                           "points":  24
+                                       },
+                                       {
+                                           "text":  "Digs Holes",
+                                           "points":  16
+                                       },
+                                       {
+                                           "text":  "Jumps on People",
+                                           "points":  12
+                                       },
+                                       {
+                                           "text":  "Sheds",
+                                           "points":  8
+                                       },
+                                       {
+                                           "text":  "Licks",
+                                           "points":  6
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name an animal you see at the zoo.",
+                       "answers":  [
+                                       {
+                                           "text":  "Lion",
+                                           "points":  28
+                                       },
+                                       {
+                                           "text":  "Elephant",
+                                           "points":  24
+                                       },
+                                       {
+                                           "text":  "Monkey",
+                                           "points":  18
+                                       },
+                                       {
+                                           "text":  "Giraffe",
+                                           "points":  14
+                                       },
+                                       {
+                                           "text":  "Tiger",
+                                           "points":  10
+                                       },
+                                       {
+                                           "text":  "Bear",
+                                           "points":  6
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name something you buy for a pet.",
+                       "answers":  [
+                                       {
+                                           "text":  "Food",
+                                           "points":  36
+                                       },
+                                       {
+                                           "text":  "Toys",
+                                           "points":  24
+                                       },
+                                       {
+                                           "text":  "Bed",
+                                           "points":  14
+                                       },
+                                       {
+                                           "text":  "Leash",
+                                           "points":  12
+                                       },
+                                       {
+                                           "text":  "Treats",
+                                           "points":  8
+                                       },
+                                       {
+                                           "text":  "Collar",
+                                           "points":  6
+                                       }
+                                   ]
+                   }
+               ],
+    "fastMoney":  [
+                      {
+                          "question":  "Name an animal that is a farm animal.",
+                          "answers":  [
+                                          {
+                                              "text":  "Cow",
+                                              "points":  30
+                                          },
+                                          {
+                                              "text":  "Pig",
+                                              "points":  24
+                                          },
+                                          {
+                                              "text":  "Chicken",
+                                              "points":  18
+                                          },
+                                          {
+                                              "text":  "Horse",
+                                              "points":  14
+                                          },
+                                          {
+                                              "text":  "Sheep",
+                                              "points":  8
+                                          },
+                                          {
+                                              "text":  "Goat",
+                                              "points":  6
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name a trick you teach a dog.",
+                          "answers":  [
+                                          {
+                                              "text":  "Sit",
+                                              "points":  38
+                                          },
+                                          {
+                                              "text":  "Roll Over",
+                                              "points":  22
+                                          },
+                                          {
+                                              "text":  "Shake",
+                                              "points":  16
+                                          },
+                                          {
+                                              "text":  "Stay",
+                                              "points":  12
+                                          },
+                                          {
+                                              "text":  "Fetch",
+                                              "points":  7
+                                          },
+                                          {
+                                              "text":  "Play Dead",
+                                              "points":  5
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name an animal that is scary.",
+                          "answers":  [
+                                          {
+                                              "text":  "Snake",
+                                              "points":  32
+                                          },
+                                          {
+                                              "text":  "Shark",
+                                              "points":  24
+                                          },
+                                          {
+                                              "text":  "Spider",
+                                              "points":  20
+                                          },
+                                          {
+                                              "text":  "Bear",
+                                              "points":  10
+                                          },
+                                          {
+                                              "text":  "Lion",
+                                              "points":  8
+                                          },
+                                          {
+                                              "text":  "Alligator",
+                                              "points":  6
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name a sound an animal makes.",
+                          "answers":  [
+                                          {
+                                              "text":  "Bark",
+                                              "points":  30
+                                          },
+                                          {
+                                              "text":  "Meow",
+                                              "points":  28
+                                          },
+                                          {
+                                              "text":  "Moo",
+                                              "points":  16
+                                          },
+                                          {
+                                              "text":  "Roar",
+                                              "points":  12
+                                          },
+                                          {
+                                              "text":  "Quack",
+                                              "points":  8
+                                          },
+                                          {
+                                              "text":  "Oink",
+                                              "points":  6
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name an animal that sleeps a lot.",
+                          "answers":  [
+                                          {
+                                              "text":  "Cat",
+                                              "points":  36
+                                          },
+                                          {
+                                              "text":  "Sloth",
+                                              "points":  24
+                                          },
+                                          {
+                                              "text":  "Bear",
+                                              "points":  16
+                                          },
+                                          {
+                                              "text":  "Koala",
+                                              "points":  12
+                                          },
+                                          {
+                                              "text":  "Dog",
+                                              "points":  8
+                                          },
+                                          {
+                                              "text":  "Bat",
+                                              "points":  4
+                                          }
+                                      ]
+                      }
+                  ]
+}

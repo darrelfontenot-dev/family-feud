@@ -1,0 +1,298 @@
+{
+    "id":  "fast-food",
+    "title":  "Fast Food",
+    "rounds":  [
+                   {
+                       "question":  "Name a fast food restaurant.",
+                       "answers":  [
+                                       {
+                                           "text":  "McDonalds",
+                                           "points":  34
+                                       },
+                                       {
+                                           "text":  "Burger King",
+                                           "points":  18
+                                       },
+                                       {
+                                           "text":  "Wendys",
+                                           "points":  14
+                                       },
+                                       {
+                                           "text":  "Taco Bell",
+                                           "points":  12
+                                       },
+                                       {
+                                           "text":  "KFC",
+                                           "points":  12
+                                       },
+                                       {
+                                           "text":  "Subway",
+                                           "points":  10
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name something you order with a burger.",
+                       "answers":  [
+                                       {
+                                           "text":  "Fries",
+                                           "points":  56
+                                       },
+                                       {
+                                           "text":  "Soda",
+                                           "points":  20
+                                       },
+                                       {
+                                           "text":  "Onion Rings",
+                                           "points":  10
+                                       },
+                                       {
+                                           "text":  "Milkshake",
+                                           "points":  8
+                                       },
+                                       {
+                                           "text":  "Nuggets",
+                                           "points":  4
+                                       },
+                                       {
+                                           "text":  "Salad",
+                                           "points":  2
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name a topping on a burger.",
+                       "answers":  [
+                                       {
+                                           "text":  "Cheese",
+                                           "points":  30
+                                       },
+                                       {
+                                           "text":  "Lettuce",
+                                           "points":  22
+                                       },
+                                       {
+                                           "text":  "Tomato",
+                                           "points":  18
+                                       },
+                                       {
+                                           "text":  "Pickles",
+                                           "points":  14
+                                       },
+                                       {
+                                           "text":  "Onion",
+                                           "points":  10
+                                       },
+                                       {
+                                           "text":  "Bacon",
+                                           "points":  6
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name a dipping sauce.",
+                       "answers":  [
+                                       {
+                                           "text":  "Ketchup",
+                                           "points":  34
+                                       },
+                                       {
+                                           "text":  "Ranch",
+                                           "points":  24
+                                       },
+                                       {
+                                           "text":  "BBQ",
+                                           "points":  16
+                                       },
+                                       {
+                                           "text":  "Honey Mustard",
+                                           "points":  12
+                                       },
+                                       {
+                                           "text":  "Mayo",
+                                           "points":  8
+                                       },
+                                       {
+                                           "text":  "Sweet and Sour",
+                                           "points":  6
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name a drink you get at a drive-thru.",
+                       "answers":  [
+                                       {
+                                           "text":  "Coke",
+                                           "points":  36
+                                       },
+                                       {
+                                           "text":  "Sprite",
+                                           "points":  16
+                                       },
+                                       {
+                                           "text":  "Milkshake",
+                                           "points":  14
+                                       },
+                                       {
+                                           "text":  "Dr Pepper",
+                                           "points":  12
+                                       },
+                                       {
+                                           "text":  "Iced Tea",
+                                           "points":  12
+                                       },
+                                       {
+                                           "text":  "Lemonade",
+                                           "points":  10
+                                       }
+                                   ]
+                   }
+               ],
+    "fastMoney":  [
+                      {
+                          "question":  "Name something annoying about the drive-thru.",
+                          "answers":  [
+                                          {
+                                              "text":  "Long Wait",
+                                              "points":  38
+                                          },
+                                          {
+                                              "text":  "Wrong Order",
+                                              "points":  28
+                                          },
+                                          {
+                                              "text":  "Cant Hear",
+                                              "points":  14
+                                          },
+                                          {
+                                              "text":  "Cold Food",
+                                              "points":  10
+                                          },
+                                          {
+                                              "text":  "Missing Items",
+                                              "points":  6
+                                          },
+                                          {
+                                              "text":  "Rude Staff",
+                                              "points":  4
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name a breakfast fast food item.",
+                          "answers":  [
+                                          {
+                                              "text":  "Egg McMuffin",
+                                              "points":  28
+                                          },
+                                          {
+                                              "text":  "Hash Browns",
+                                              "points":  24
+                                          },
+                                          {
+                                              "text":  "Biscuit",
+                                              "points":  18
+                                          },
+                                          {
+                                              "text":  "Pancakes",
+                                              "points":  14
+                                          },
+                                          {
+                                              "text":  "Bagel",
+                                              "points":  10
+                                          },
+                                          {
+                                              "text":  "Burrito",
+                                              "points":  6
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name a pizza topping.",
+                          "answers":  [
+                                          {
+                                              "text":  "Pepperoni",
+                                              "points":  42
+                                          },
+                                          {
+                                              "text":  "Cheese",
+                                              "points":  20
+                                          },
+                                          {
+                                              "text":  "Sausage",
+                                              "points":  14
+                                          },
+                                          {
+                                              "text":  "Mushrooms",
+                                              "points":  10
+                                          },
+                                          {
+                                              "text":  "Olives",
+                                              "points":  8
+                                          },
+                                          {
+                                              "text":  "Pineapple",
+                                              "points":  6
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name a food that comes in a bucket or box.",
+                          "answers":  [
+                                          {
+                                              "text":  "Chicken",
+                                              "points":  42
+                                          },
+                                          {
+                                              "text":  "Popcorn",
+                                              "points":  20
+                                          },
+                                          {
+                                              "text":  "Fries",
+                                              "points":  14
+                                          },
+                                          {
+                                              "text":  "Nuggets",
+                                              "points":  10
+                                          },
+                                          {
+                                              "text":  "Pizza",
+                                              "points":  8
+                                          },
+                                          {
+                                              "text":  "Donuts",
+                                              "points":  6
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name a fast food dessert.",
+                          "answers":  [
+                                          {
+                                              "text":  "Ice Cream",
+                                              "points":  34
+                                          },
+                                          {
+                                              "text":  "Apple Pie",
+                                              "points":  22
+                                          },
+                                          {
+                                              "text":  "Cookie",
+                                              "points":  18
+                                          },
+                                          {
+                                              "text":  "Milkshake",
+                                              "points":  12
+                                          },
+                                          {
+                                              "text":  "Sundae",
+                                              "points":  8
+                                          },
+                                          {
+                                              "text":  "Cinnamon Twists",
+                                              "points":  6
+                                          }
+                                      ]
+                      }
+                  ]
+}

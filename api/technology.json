@@ -1,0 +1,298 @@
+{
+    "id":  "technology",
+    "title":  "Technology",
+    "rounds":  [
+                   {
+                       "question":  "Name something you charge.",
+                       "answers":  [
+                                       {
+                                           "text":  "Phone",
+                                           "points":  50
+                                       },
+                                       {
+                                           "text":  "Laptop",
+                                           "points":  20
+                                       },
+                                       {
+                                           "text":  "Tablet",
+                                           "points":  12
+                                       },
+                                       {
+                                           "text":  "Car",
+                                           "points":  8
+                                       },
+                                       {
+                                           "text":  "Watch",
+                                           "points":  6
+                                       },
+                                       {
+                                           "text":  "Headphones",
+                                           "points":  4
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name a social media app.",
+                       "answers":  [
+                                       {
+                                           "text":  "Facebook",
+                                           "points":  30
+                                       },
+                                       {
+                                           "text":  "Instagram",
+                                           "points":  26
+                                       },
+                                       {
+                                           "text":  "TikTok",
+                                           "points":  20
+                                       },
+                                       {
+                                           "text":  "Twitter",
+                                           "points":  12
+                                       },
+                                       {
+                                           "text":  "Snapchat",
+                                           "points":  8
+                                       },
+                                       {
+                                           "text":  "YouTube",
+                                           "points":  4
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name something people do on their phones.",
+                       "answers":  [
+                                       {
+                                           "text":  "Text",
+                                           "points":  30
+                                       },
+                                       {
+                                           "text":  "Scroll Social Media",
+                                           "points":  24
+                                       },
+                                       {
+                                           "text":  "Play Games",
+                                           "points":  16
+                                       },
+                                       {
+                                           "text":  "Call",
+                                           "points":  14
+                                       },
+                                       {
+                                           "text":  "Watch Videos",
+                                           "points":  10
+                                       },
+                                       {
+                                           "text":  "Take Photos",
+                                           "points":  6
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name a brand of phone.",
+                       "answers":  [
+                                       {
+                                           "text":  "Apple",
+                                           "points":  44
+                                       },
+                                       {
+                                           "text":  "Samsung",
+                                           "points":  30
+                                       },
+                                       {
+                                           "text":  "Google",
+                                           "points":  12
+                                       },
+                                       {
+                                           "text":  "Motorola",
+                                           "points":  6
+                                       },
+                                       {
+                                           "text":  "LG",
+                                           "points":  5
+                                       },
+                                       {
+                                           "text":  "Nokia",
+                                           "points":  3
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name something that annoys you about technology.",
+                       "answers":  [
+                                       {
+                                           "text":  "Slow Wifi",
+                                           "points":  36
+                                       },
+                                       {
+                                           "text":  "Dead Battery",
+                                           "points":  24
+                                       },
+                                       {
+                                           "text":  "Updates",
+                                           "points":  14
+                                       },
+                                       {
+                                           "text":  "Passwords",
+                                           "points":  12
+                                       },
+                                       {
+                                           "text":  "Freezing",
+                                           "points":  8
+                                       },
+                                       {
+                                           "text":  "Spam",
+                                           "points":  6
+                                       }
+                                   ]
+                   }
+               ],
+    "fastMoney":  [
+                      {
+                          "question":  "Name a streaming service.",
+                          "answers":  [
+                                          {
+                                              "text":  "Netflix",
+                                              "points":  40
+                                          },
+                                          {
+                                              "text":  "Hulu",
+                                              "points":  20
+                                          },
+                                          {
+                                              "text":  "Disney Plus",
+                                              "points":  16
+                                          },
+                                          {
+                                              "text":  "Amazon Prime",
+                                              "points":  12
+                                          },
+                                          {
+                                              "text":  "HBO Max",
+                                              "points":  7
+                                          },
+                                          {
+                                              "text":  "YouTube",
+                                              "points":  5
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name something you do on a computer.",
+                          "answers":  [
+                                          {
+                                              "text":  "Work",
+                                              "points":  28
+                                          },
+                                          {
+                                              "text":  "Browse the Web",
+                                              "points":  24
+                                          },
+                                          {
+                                              "text":  "Play Games",
+                                              "points":  18
+                                          },
+                                          {
+                                              "text":  "Email",
+                                              "points":  14
+                                          },
+                                          {
+                                              "text":  "Watch Videos",
+                                              "points":  10
+                                          },
+                                          {
+                                              "text":  "Shop",
+                                              "points":  6
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name a video game console.",
+                          "answers":  [
+                                          {
+                                              "text":  "PlayStation",
+                                              "points":  34
+                                          },
+                                          {
+                                              "text":  "Xbox",
+                                              "points":  30
+                                          },
+                                          {
+                                              "text":  "Nintendo Switch",
+                                              "points":  20
+                                          },
+                                          {
+                                              "text":  "Wii",
+                                              "points":  8
+                                          },
+                                          {
+                                              "text":  "Atari",
+                                              "points":  5
+                                          },
+                                          {
+                                              "text":  "Sega",
+                                              "points":  3
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name a smart device in your home.",
+                          "answers":  [
+                                          {
+                                              "text":  "Smart TV",
+                                              "points":  30
+                                          },
+                                          {
+                                              "text":  "Alexa",
+                                              "points":  26
+                                          },
+                                          {
+                                              "text":  "Thermostat",
+                                              "points":  16
+                                          },
+                                          {
+                                              "text":  "Doorbell",
+                                              "points":  12
+                                          },
+                                          {
+                                              "text":  "Speaker",
+                                              "points":  10
+                                          },
+                                          {
+                                              "text":  "Lights",
+                                              "points":  6
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name something people do when the wifi goes out.",
+                          "answers":  [
+                                          {
+                                              "text":  "Restart Router",
+                                              "points":  36
+                                          },
+                                          {
+                                              "text":  "Call Provider",
+                                              "points":  20
+                                          },
+                                          {
+                                              "text":  "Complain",
+                                              "points":  16
+                                          },
+                                          {
+                                              "text":  "Use Phone Data",
+                                              "points":  14
+                                          },
+                                          {
+                                              "text":  "Panic",
+                                              "points":  8
+                                          },
+                                          {
+                                              "text":  "Go Outside",
+                                              "points":  6
+                                          }
+                                      ]
+                      }
+                  ]
+}

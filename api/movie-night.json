@@ -1,0 +1,298 @@
+{
+    "id":  "movie-night",
+    "title":  "Movie Night",
+    "rounds":  [
+                   {
+                       "question":  "Name something you buy at the movie theater concession stand.",
+                       "answers":  [
+                                       {
+                                           "text":  "Popcorn",
+                                           "points":  38
+                                       },
+                                       {
+                                           "text":  "Soda",
+                                           "points":  26
+                                       },
+                                       {
+                                           "text":  "Candy",
+                                           "points":  14
+                                       },
+                                       {
+                                           "text":  "Nachos",
+                                           "points":  9
+                                       },
+                                       {
+                                           "text":  "Hot Dog",
+                                           "points":  7
+                                       },
+                                       {
+                                           "text":  "Slushie",
+                                           "points":  6
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name a movie genre.",
+                       "answers":  [
+                                       {
+                                           "text":  "Comedy",
+                                           "points":  28
+                                       },
+                                       {
+                                           "text":  "Horror",
+                                           "points":  24
+                                       },
+                                       {
+                                           "text":  "Action",
+                                           "points":  20
+                                       },
+                                       {
+                                           "text":  "Romance",
+                                           "points":  12
+                                       },
+                                       {
+                                           "text":  "Sci-Fi",
+                                           "points":  9
+                                       },
+                                       {
+                                           "text":  "Drama",
+                                           "points":  7
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name something people do when a movie gets scary.",
+                       "answers":  [
+                                       {
+                                           "text":  "Cover Eyes",
+                                           "points":  36
+                                       },
+                                       {
+                                           "text":  "Scream",
+                                           "points":  25
+                                       },
+                                       {
+                                           "text":  "Grab Someone",
+                                           "points":  18
+                                       },
+                                       {
+                                           "text":  "Look Away",
+                                           "points":  10
+                                       },
+                                       {
+                                           "text":  "Jump",
+                                           "points":  7
+                                       },
+                                       {
+                                           "text":  "Leave",
+                                           "points":  4
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name a famous movie villain.",
+                       "answers":  [
+                                       {
+                                           "text":  "Darth Vader",
+                                           "points":  30
+                                       },
+                                       {
+                                           "text":  "Joker",
+                                           "points":  22
+                                       },
+                                       {
+                                           "text":  "Voldemort",
+                                           "points":  16
+                                       },
+                                       {
+                                           "text":  "Freddy Krueger",
+                                           "points":  12
+                                       },
+                                       {
+                                           "text":  "Hannibal Lecter",
+                                           "points":  11
+                                       },
+                                       {
+                                           "text":  "Thanos",
+                                           "points":  9
+                                       }
+                                   ]
+                   },
+                   {
+                       "question":  "Name something annoying people do in a theater.",
+                       "answers":  [
+                                       {
+                                           "text":  "Talk",
+                                           "points":  35
+                                       },
+                                       {
+                                           "text":  "Use Phone",
+                                           "points":  28
+                                       },
+                                       {
+                                           "text":  "Kick Seat",
+                                           "points":  14
+                                       },
+                                       {
+                                           "text":  "Loud Chewing",
+                                           "points":  11
+                                       },
+                                       {
+                                           "text":  "Arrive Late",
+                                           "points":  7
+                                       },
+                                       {
+                                           "text":  "Laugh Too Loud",
+                                           "points":  5
+                                       }
+                                   ]
+                   }
+               ],
+    "fastMoney":  [
+                      {
+                          "question":  "Name a movie that has a sequel.",
+                          "answers":  [
+                                          {
+                                              "text":  "Toy Story",
+                                              "points":  26
+                                          },
+                                          {
+                                              "text":  "Shrek",
+                                              "points":  20
+                                          },
+                                          {
+                                              "text":  "Frozen",
+                                              "points":  18
+                                          },
+                                          {
+                                              "text":  "Star Wars",
+                                              "points":  16
+                                          },
+                                          {
+                                              "text":  "Jaws",
+                                              "points":  11
+                                          },
+                                          {
+                                              "text":  "Rocky",
+                                              "points":  9
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name something you need for a home movie night.",
+                          "answers":  [
+                                          {
+                                              "text":  "Popcorn",
+                                              "points":  34
+                                          },
+                                          {
+                                              "text":  "Blanket",
+                                              "points":  24
+                                          },
+                                          {
+                                              "text":  "Snacks",
+                                              "points":  18
+                                          },
+                                          {
+                                              "text":  "Remote",
+                                              "points":  12
+                                          },
+                                          {
+                                              "text":  "Pillows",
+                                              "points":  7
+                                          },
+                                          {
+                                              "text":  "Couch",
+                                              "points":  5
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name a famous movie actor.",
+                          "answers":  [
+                                          {
+                                              "text":  "Tom Hanks",
+                                              "points":  24
+                                          },
+                                          {
+                                              "text":  "Brad Pitt",
+                                              "points":  21
+                                          },
+                                          {
+                                              "text":  "Will Smith",
+                                              "points":  18
+                                          },
+                                          {
+                                              "text":  "Tom Cruise",
+                                              "points":  17
+                                          },
+                                          {
+                                              "text":  "Leonardo DiCaprio",
+                                              "points":  12
+                                          },
+                                          {
+                                              "text":  "Denzel Washington",
+                                              "points":  8
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name a movie everyone cries at.",
+                          "answers":  [
+                                          {
+                                              "text":  "Titanic",
+                                              "points":  30
+                                          },
+                                          {
+                                              "text":  "The Notebook",
+                                              "points":  22
+                                          },
+                                          {
+                                              "text":  "Bambi",
+                                              "points":  17
+                                          },
+                                          {
+                                              "text":  "Up",
+                                              "points":  14
+                                          },
+                                          {
+                                              "text":  "Marley and Me",
+                                              "points":  10
+                                          },
+                                          {
+                                              "text":  "The Lion King",
+                                              "points":  7
+                                          }
+                                      ]
+                      },
+                      {
+                          "question":  "Name a place a movie might be set.",
+                          "answers":  [
+                                          {
+                                              "text":  "New York",
+                                              "points":  28
+                                          },
+                                          {
+                                              "text":  "Space",
+                                              "points":  22
+                                          },
+                                          {
+                                              "text":  "Paris",
+                                              "points":  18
+                                          },
+                                          {
+                                              "text":  "Hollywood",
+                                              "points":  14
+                                          },
+                                          {
+                                              "text":  "Old West",
+                                              "points":  10
+                                          },
+                                          {
+                                              "text":  "London",
+                                              "points":  8
+                                          }
+                                      ]
+                      }
+                  ]
+}
