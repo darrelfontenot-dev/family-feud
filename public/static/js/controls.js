@@ -37,13 +37,15 @@
   function fmRevealInfo(s) {
     var f = s.fmS, p = f.step === 'p1_reveal' ? 'p1' : f.step === 'p2_reveal' ? 'p2' : null;
     if (!p) return '';
-    var qi = Math.min(Math.max(f.ri - 1, 0), s.fm.length - 1);
+    var n = s.fm.length;
+    if (f.ri >= n) return '<p class="hp-who">' + (p === 'p1' ? 'Player 1' : 'Player 2') + ': all answers revealed</p>';
+    var qi = f.ri;
     var r = s.fm[qi], idx = f.a[p][qi] == null ? -1 : f.a[p][qi];
     var said = idx >= 0 ? '#' + (idx + 1) + ' answer: ' + esc(r.answers[idx].text) + ' (' + r.answers[idx].points + ')' : 'Not on the board';
     var list = '<ol class="hp-answers">' + r.answers.map(function (a, i) {
       return '<li class="' + (i === idx ? 'is-shown' : '') + '"><span class="hp-ans"><span class="hp-rank">' + (i + 1) + '</span><span class="hp-text">' + esc(a.text) + '</span><span class="hp-pts">' + a.points + '</span></span></li>';
     }).join('') + '</ol>';
-    return '<p class="hp-who">' + (p === 'p1' ? 'Player 1' : 'Player 2') + (f.ri === 0 ? ' &middot; up next' : '') + ' &middot; Q' + (qi + 1) + '</p><p class="hp-q">' + esc(r.question) + '</p>' +
+    return '<p class="hp-who">' + (p === 'p1' ? 'Player 1' : 'Player 2') + ' &middot; Next to reveal: Q' + (qi + 1) + '</p><p class="hp-q">' + esc(r.question) + '</p>' +
       '<p class="hp-who">They said &mdash; ' + said + '</p>' + list;
   }
 
