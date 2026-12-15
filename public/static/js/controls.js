@@ -33,6 +33,20 @@
     }).join('') + '</div>';
   }
 
+  /* Host-only: the question being revealed, what the player said, and the full answer list. */
+  function fmRevealInfo(s) {
+    var f = s.fmS, p = f.step === 'p1_reveal' ? 'p1' : f.step === 'p2_reveal' ? 'p2' : null;
+    if (!p) return '';
+    var qi = Math.min(Math.max(f.ri - 1, 0), s.fm.length - 1);
+    var r = s.fm[qi], idx = f.a[p][qi] == null ? -1 : f.a[p][qi];
+    var said = idx >= 0 ? '#' + (idx + 1) + ' answer: ' + esc(r.answers[idx].text) + ' (' + r.answers[idx].points + ')' : 'Not on the board';
+    var list = '<ol class="hp-answers">' + r.answers.map(function (a, i) {
+      return '<li class="' + (i === idx ? 'is-shown' : '') + '"><span class="hp-ans"><span class="hp-rank">' + (i + 1) + '</span><span class="hp-text">' + esc(a.text) + '</span><span class="hp-pts">' + a.points + '</span></span></li>';
+    }).join('') + '</ol>';
+    return '<p class="hp-who">' + (p === 'p1' ? 'Player 1' : 'Player 2') + (f.ri === 0 ? ' &middot; up next' : '') + ' &middot; Q' + (qi + 1) + '</p><p class="hp-q">' + esc(r.question) + '</p>' +
+      '<p class="hp-who">They said &mdash; ' + said + '</p>' + list;
+  }
+
   function html(s, meta) {
     meta = meta || {};
     var q = s.q, f = q.face, T = function (i) { return esc(s.teams[i].name); };
@@ -78,7 +92,7 @@
         } else if (f2.step === 'done') {
           main = '<p class="hp-who">Total ' + f2.total + ' of ' + f2.target + (f2.total >= f2.target ? ' &mdash; a winner!' : '') + '</p><div class="hp-row">' + btn('advance', [], 'Finish the Game', 'btn-primary', 'Space') + '</div>';
         } else {
-          main = '<div class="hp-row">' + btn('advance', [], 'Reveal Next', 'btn-primary', 'Space') + '</div>';
+          main = fmRevealInfo(s) + '<div class="hp-row">' + btn('advance', [], 'Reveal Next', 'btn-primary', 'Space') + '</div>';
         }
         break;
       }
