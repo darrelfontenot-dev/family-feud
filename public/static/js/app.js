@@ -216,6 +216,7 @@
     $('sel-game').addEventListener('change', function () { prefs.game = $('sel-game').value; FF.savePrefs(prefs); showGameInfo(); });
     $('btn-reload-games').onclick = loadGames;
     $('btn-start').onclick = startGame;
+    $('btn-tour').onclick = function () { global.FFTour.start(); };
     wireLink('room-link', 'btn-copy-link', 'btn-qr-link', 'qr-link');
     wireLink('mod-link-input', 'btn-copy-mod', 'btn-qr-mod', 'qr-mod');
     $('room-joined').addEventListener('click', function (e) {
@@ -347,7 +348,7 @@
     show('setup');
     resumeBox();
     loadMe();
-    loadGames();
+    loadGames().then(function () { global.FFTour.maybeAutoStart(); });
   }
 
   init();
